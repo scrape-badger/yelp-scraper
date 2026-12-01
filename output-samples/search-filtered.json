@@ -1,0 +1,1714 @@
+{
+  "ads": [
+    {
+      "position": 1,
+      "is_ad": true,
+      "id": "xN0FLLHRrrFLoJnXcFb4lA",
+      "alias": "ixxa-coffee-roasters-cafe-and-plant-shop-whiting-2",
+      "name": "Ixxa Coffee Roasters Cafe & Plant Shop",
+      "url": "https://www.yelp.com/biz/ixxa-coffee-roasters-cafe-and-plant-shop-whiting-2",
+      "rating": 4.8,
+      "review_count": 35,
+      "price": null,
+      "price_level": null,
+      "categories": [
+        {
+          "title": "Coffee Roasteries",
+          "alias": "coffeeroasteries"
+        },
+        {
+          "title": "Nurseries & Gardening",
+          "alias": null
+        },
+        {
+          "title": "Cafes",
+          "alias": "cafes"
+        }
+      ],
+      "neighborhoods": [],
+      "address": "1720 Calumet Ave",
+      "city": "Whiting",
+      "phone": "(219) 232-8138",
+      "timezone": "America/Chicago",
+      "opening_hours": [
+        {
+          "day": "Monday",
+          "open": "07:00",
+          "close": "15:00"
+        },
+        {
+          "day": "Tuesday",
+          "open": "07:00",
+          "close": "15:00"
+        },
+        {
+          "day": "Wednesday",
+          "open": "07:00",
+          "close": "15:00"
+        },
+        {
+          "day": "Thursday",
+          "open": "07:00",
+          "close": "15:00"
+        },
+        {
+          "day": "Friday",
+          "open": "07:00",
+          "close": "17:00"
+        },
+        {
+          "day": "Saturday",
+          "open": "09:00",
+          "close": "17:00"
+        },
+        {
+          "day": "Sunday",
+          "open": "09:00",
+          "close": "15:00"
+        }
+      ],
+      "snippet": "I just can't say enough about this little gem. Coffee and teas or matcha are delicious. The iced rose matcha is THE BEST with a perfectly delicate…",
+      "snippet_type": "review",
+      "highlights": [],
+      "tags": [
+        "On their website: espresso"
+      ],
+      "photos": [
+        "https://s3-media0.fl.yelpcdn.com/bphoto/zMNutwLAlc4v-m96maRDpg/ls.jpg"
+      ],
+      "alternate_names": [],
+      "is_service_area_business": false,
+      "is_yelp_guaranteed": false,
+      "has_verified_license": false,
+      "ad_placement": "vertical_0"
+    },
+    {
+      "position": 2,
+      "is_ad": true,
+      "id": "7RByla5B7JcUTqgMTRGVoA",
+      "alias": "hanabusa-cafe-chicago",
+      "name": "Hanabusa Cafe",
+      "url": "https://www.yelp.com/biz/hanabusa-cafe-chicago",
+      "rating": 3.9,
+      "review_count": 573,
+      "price": "$$",
+      "price_level": 2,
+      "categories": [
+        {
+          "title": "Pancakes",
+          "alias": "pancakes"
+        },
+        {
+          "title": "Cafes",
+          "alias": "cafes"
+        },
+        {
+          "title": "Japanese",
+          "alias": null
+        }
+      ],
+      "neighborhoods": [
+        "The Loop"
+      ],
+      "address": "29 E Madison St",
+      "city": "Chicago",
+      "phone": "(331) 273-3466",
+      "timezone": "America/Chicago",
+      "opening_hours": [
+        {
+          "day": "Monday",
+          "open": "09:00",
+          "close": "16:00"
+        },
+        {
+          "day": "Tuesday",
+          "open": "09:00",
+          "close": "16:00"
+        },
+        {
+          "day": "Wednesday",
+          "open": "09:00",
+          "close": "16:00"
+        },
+        {
+          "day": "Thursday",
+          "open": "09:00",
+          "close": "16:00"
+        },
+        {
+          "day": "Friday",
+          "open": "09:00",
+          "close": "16:00"
+        },
+        {
+          "day": "Saturday",
+          "open": "08:30",
+          "close": "16:00"
+        },
+        {
+          "day": "Sunday",
+          "open": "08:30",
+          "close": "16:00"
+        }
+      ],
+      "snippet": "Hanabusa Cafe from Toronto is now in Chicago. We are famous for our Japanese Soufflé pancake, and it is served with a variety of delicious sauces and…",
+      "snippet_type": "specialty",
+      "highlights": [],
+      "tags": [
+        "On their website: tea"
+      ],
+      "photos": [
+        "https://s3-media0.fl.yelpcdn.com/bphoto/BYOLKiAAEm1DScqFhwicSg/ls.jpg"
+      ],
+      "alternate_names": [],
+      "is_service_area_business": false,
+      "is_yelp_guaranteed": false,
+      "has_verified_license": false,
+      "ad_placement": "vertical_0"
+    },
+    {
+      "position": 3,
+      "is_ad": true,
+      "id": "lg4j69pybAAr8ULWh5Z03g",
+      "alias": "arwa-yemeni-coffee-chicago-2",
+      "name": "Arwa Yemeni Coffee",
+      "url": "https://www.yelp.com/biz/arwa-yemeni-coffee-chicago-2",
+      "rating": 4.4,
+      "review_count": 28,
+      "price": null,
+      "price_level": null,
+      "categories": [
+        {
+          "title": "Coffee & Tea",
+          "alias": "coffee"
+        },
+        {
+          "title": "Desserts",
+          "alias": "desserts"
+        }
+      ],
+      "neighborhoods": [
+        "Bucktown",
+        "Logan Square"
+      ],
+      "address": "1953 N Milwaukee Ave",
+      "city": "Chicago",
+      "phone": "(224) 300-0808",
+      "timezone": "America/Chicago",
+      "opening_hours": [
+        {
+          "day": "Monday",
+          "open": "07:00",
+          "close": "21:00"
+        },
+        {
+          "day": "Tuesday",
+          "open": "07:00",
+          "close": "21:00"
+        },
+        {
+          "day": "Wednesday",
+          "open": "07:00",
+          "close": "21:00"
+        },
+        {
+          "day": "Thursday",
+          "open": "07:00",
+          "close": "21:00"
+        },
+        {
+          "day": "Friday",
+          "open": "07:00",
+          "close": "23:00"
+        },
+        {
+          "day": "Saturday",
+          "open": "07:00",
+          "close": "23:00"
+        },
+        {
+          "day": "Sunday",
+          "open": "07:00",
+          "close": "20:00"
+        }
+      ],
+      "snippet": "Unique but still checks the every day box (for your morning coffee run, your remote work space) - feels like an easy routine vacation. Drinks are…",
+      "snippet_type": "review",
+      "highlights": [
+        "Locally owned & operated",
+        "Free WiFi"
+      ],
+      "tags": [],
+      "photos": [
+        "https://s3-media0.fl.yelpcdn.com/bphoto/2cQzv6cs5zSaTy4eFietig/ls.jpg"
+      ],
+      "alternate_names": [],
+      "is_service_area_business": false,
+      "is_yelp_guaranteed": false,
+      "has_verified_license": false,
+      "ad_placement": "vertical_0"
+    }
+  ],
+  "did_you_mean": null,
+  "fetched_at": "2026-12-01T21:00:11Z",
+  "fetched_utc": 1796158811.174,
+  "filters": {
+    "category": {
+      "title": "Category",
+      "type": "button",
+      "options": [
+        {
+          "value": "coffee",
+          "text": "Coffee & Tea",
+          "selected": true
+        },
+        {
+          "value": "coffeeroasteries",
+          "text": "Coffee Roasteries",
+          "selected": false
+        },
+        {
+          "value": "food",
+          "text": "Food",
+          "selected": false
+        },
+        {
+          "value": "tea",
+          "text": "Tea Rooms",
+          "selected": false
+        },
+        {
+          "value": "bubbletea",
+          "text": "Bubble Tea",
+          "selected": false
+        },
+        {
+          "value": "cafes",
+          "text": "Cafes",
+          "selected": false
+        },
+        {
+          "value": "bagels",
+          "text": "Bagels",
+          "selected": false
+        },
+        {
+          "value": "juicebars",
+          "text": "Juice Bars & Smoothies",
+          "selected": false
+        },
+        {
+          "value": "cakeshop",
+          "text": "Patisserie/Cake Shop",
+          "selected": false
+        },
+        {
+          "value": "bakeries",
+          "text": "Bakeries",
+          "selected": false
+        },
+        {
+          "value": "acaibowls",
+          "text": "Acai Bowls",
+          "selected": false
+        },
+        {
+          "value": "empanadas",
+          "text": "Empanadas",
+          "selected": false
+        },
+        {
+          "value": "gelato",
+          "text": "Gelato",
+          "selected": false
+        },
+        {
+          "value": "donuts",
+          "text": "Donuts",
+          "selected": false
+        },
+        {
+          "value": "chocolate",
+          "text": "Chocolatiers & Shops",
+          "selected": false
+        },
+        {
+          "value": "creperies",
+          "text": "Creperies",
+          "selected": false
+        },
+        {
+          "value": "desserts",
+          "text": "Desserts",
+          "selected": false
+        },
+        {
+          "value": "breakfast_brunch",
+          "text": "Breakfast & Brunch",
+          "selected": false
+        },
+        {
+          "value": "waffles",
+          "text": "Waffles",
+          "selected": false
+        },
+        {
+          "value": "wholesalers",
+          "text": "Wholesalers",
+          "selected": false
+        },
+        {
+          "value": "shavedice",
+          "text": "Shaved Ice",
+          "selected": false
+        },
+        {
+          "value": "sandwiches",
+          "text": "Sandwiches",
+          "selected": false
+        },
+        {
+          "value": "bookstores",
+          "text": "Bookstores",
+          "selected": false
+        },
+        {
+          "value": "cafeteria",
+          "text": "Cafeteria",
+          "selected": false
+        },
+        {
+          "value": "pancakes",
+          "text": "Pancakes",
+          "selected": false
+        },
+        {
+          "value": "icecream",
+          "text": "Ice Cream & Frozen Yogurt",
+          "selected": false
+        },
+        {
+          "value": "cupcakes",
+          "text": "Cupcakes",
+          "selected": false
+        },
+        {
+          "value": "taiwanese",
+          "text": "Taiwanese",
+          "selected": false
+        },
+        {
+          "value": "customcakes",
+          "text": "Custom Cakes",
+          "selected": false
+        },
+        {
+          "value": "catering",
+          "text": "Caterers",
+          "selected": false
+        },
+        {
+          "value": "foodtrucks",
+          "text": "Food Trucks",
+          "selected": false
+        },
+        {
+          "value": "candy",
+          "text": "Candy Stores",
+          "selected": false
+        },
+        {
+          "value": "french",
+          "text": "French",
+          "selected": false
+        },
+        {
+          "value": "hookah_bars",
+          "text": "Hookah Bars",
+          "selected": false
+        },
+        {
+          "value": "gluten_free",
+          "text": "Gluten-Free",
+          "selected": false
+        }
+      ]
+    },
+    "diet": {
+      "title": "Dietary Restrictions",
+      "type": "button",
+      "options": [
+        {
+          "value": "vegan",
+          "text": "Vegan",
+          "selected": false
+        }
+      ]
+    },
+    "features": {
+      "title": "Features",
+      "type": "checkbox",
+      "options": [
+        {
+          "value": "OutdoorSeating",
+          "text": "Outdoor Seating",
+          "selected": false
+        },
+        {
+          "value": "DogsAllowed",
+          "text": "Dogs Allowed",
+          "selected": false
+        },
+        {
+          "value": "open_time",
+          "text": "Open At",
+          "selected": false
+        },
+        {
+          "value": "GoodForKids",
+          "text": "Good for Kids",
+          "selected": false
+        },
+        {
+          "value": "GoodForMeal.dessert",
+          "text": "Good for Dessert",
+          "selected": false
+        },
+        {
+          "value": "RestaurantsGoodForGroups",
+          "text": "Good for Groups",
+          "selected": false
+        },
+        {
+          "value": "GoodForMeal.dinner",
+          "text": "Good for Dinner",
+          "selected": false
+        },
+        {
+          "value": "GoodForMeal.latenight",
+          "text": "Good for Late Night",
+          "selected": false
+        },
+        {
+          "value": "GoodForMeal.breakfast",
+          "text": "Good for Breakfast",
+          "selected": false
+        },
+        {
+          "value": "GoodForMeal.lunch",
+          "text": "Good for Lunch",
+          "selected": false
+        },
+        {
+          "value": "BusinessAcceptsCreditCards",
+          "text": "Accepts Credit Cards",
+          "selected": false
+        },
+        {
+          "value": "GoodForMeal.brunch",
+          "text": "Good for Brunch",
+          "selected": false
+        },
+        {
+          "value": "BusinessAcceptsApplePay",
+          "text": "Accepts Apple Pay",
+          "selected": false
+        },
+        {
+          "value": "BusinessAcceptsBitcoin",
+          "text": "Accepts Cryptocurrency",
+          "selected": false
+        },
+        {
+          "value": "BusinessOpenToAll",
+          "text": "Open to All",
+          "selected": false
+        },
+        {
+          "value": "ByAppointmentOnly",
+          "text": "By Appointment Only",
+          "selected": false
+        },
+        {
+          "value": "CoatCheck",
+          "text": "Coat Check",
+          "selected": false
+        },
+        {
+          "value": "FlowerDelivery",
+          "text": "Flower Delivery",
+          "selected": false
+        },
+        {
+          "value": "GenderNeutralRestrooms",
+          "text": "Gender Neutral Restrooms",
+          "selected": false
+        },
+        {
+          "value": "HasTV",
+          "text": "Has TV",
+          "selected": false
+        },
+        {
+          "value": "hottest_new_opening",
+          "text": "Hot and New",
+          "selected": false
+        },
+        {
+          "value": "LikedByForties",
+          "text": "Liked by 40-Somethings",
+          "selected": false
+        },
+        {
+          "value": "LikedByThirties",
+          "text": "Liked by 30-Somethings",
+          "selected": false
+        },
+        {
+          "value": "LikedByTwenties",
+          "text": "Liked by 20-Somethings",
+          "selected": false
+        },
+        {
+          "value": "LikedByVegetarians",
+          "text": "Liked by Vegetarians",
+          "selected": false
+        },
+        {
+          "value": "offers_booking_task",
+          "text": "Service Booking Enabled",
+          "selected": false
+        },
+        {
+          "value": "OffersMilitaryDiscount",
+          "text": "Offers Military Discount",
+          "selected": false
+        },
+        {
+          "value": "OnlineMessageThisBusiness",
+          "text": "Request a Quote",
+          "selected": false
+        },
+        {
+          "value": "Open24Hours",
+          "text": "Open 24 Hours",
+          "selected": false
+        },
+        {
+          "value": "CheapDelivery",
+          "text": "Low Delivery Fee",
+          "selected": false
+        },
+        {
+          "value": "FastDelivery",
+          "text": "Fast Delivery",
+          "selected": false
+        },
+        {
+          "value": "FreeDelivery",
+          "text": "Free Delivery",
+          "selected": false
+        },
+        {
+          "value": "PlatformOnlineBooking",
+          "text": "Online Booking",
+          "selected": false
+        },
+        {
+          "value": "PlatformPreviouslyOrdered",
+          "text": "Order Again",
+          "selected": false
+        },
+        {
+          "value": "PlatformSpaBooking",
+          "text": "Accepts Online Appointments",
+          "selected": false
+        },
+        {
+          "value": "RestaurantsTableService",
+          "text": "Waiter Service",
+          "selected": false
+        },
+        {
+          "value": "RestaurantsReservations",
+          "text": "Takes Reservations",
+          "selected": false
+        },
+        {
+          "value": "WheelchairAccessible",
+          "text": "Wheelchair Accessible",
+          "selected": false
+        },
+        {
+          "value": "Alcohol.full_bar",
+          "text": "Full Bar",
+          "selected": false
+        },
+        {
+          "value": "Alcohol.beer_and_wine",
+          "text": "Beer & Wine Only",
+          "selected": false
+        },
+        {
+          "value": "HappyHour",
+          "text": "Good For Happy Hour",
+          "selected": false
+        },
+        {
+          "value": "Music.dj",
+          "text": "Music: DJ",
+          "selected": false
+        },
+        {
+          "value": "Music.jukebox",
+          "text": "Music: Jukebox",
+          "selected": false
+        },
+        {
+          "value": "Music.karaoke",
+          "text": "Music: Karaoke",
+          "selected": false
+        },
+        {
+          "value": "Music.live",
+          "text": "Music: Live",
+          "selected": false
+        },
+        {
+          "value": "BusinessParking.street",
+          "text": "Street Parking",
+          "selected": false
+        },
+        {
+          "value": "BusinessParking.garage",
+          "text": "Garage Parking",
+          "selected": false
+        },
+        {
+          "value": "BusinessParking.valet",
+          "text": "Valet Parking",
+          "selected": false
+        },
+        {
+          "value": "BusinessParking.lot",
+          "text": "Private Lot Parking",
+          "selected": false
+        },
+        {
+          "value": "BusinessParking.validated",
+          "text": "Validated Parking",
+          "selected": false
+        },
+        {
+          "value": "Smoking.no",
+          "text": "Smoking: No",
+          "selected": false
+        },
+        {
+          "value": "Smoking.outdoor",
+          "text": "Smoking: Outdoor Area / Patio Only",
+          "selected": false
+        },
+        {
+          "value": "Smoking.yes",
+          "text": "Smoking: Yes",
+          "selected": false
+        },
+        {
+          "value": "WiFi.paid",
+          "text": "Paid Wi-Fi",
+          "selected": false
+        }
+      ]
+    },
+    "price": {
+      "title": "Price",
+      "type": "groupedFilterToggle",
+      "options": [
+        {
+          "value": "RestaurantsPriceRange2.1",
+          "text": "$",
+          "selected": false
+        },
+        {
+          "value": "RestaurantsPriceRange2.2",
+          "text": "$$",
+          "selected": false
+        },
+        {
+          "value": "RestaurantsPriceRange2.3",
+          "text": "$$$",
+          "selected": false
+        },
+        {
+          "value": "RestaurantsPriceRange2.4",
+          "text": "$$$$",
+          "selected": false
+        }
+      ]
+    },
+    "sort": {
+      "title": "Sort:",
+      "type": "radio",
+      "options": [
+        {
+          "value": "recommended",
+          "text": "Recommended",
+          "selected": false
+        },
+        {
+          "value": "rating",
+          "text": "Highest Rated",
+          "selected": true
+        },
+        {
+          "value": "review_count",
+          "text": "Most Reviewed",
+          "selected": false
+        }
+      ]
+    },
+    "suggested": {
+      "title": "Suggested",
+      "type": "checkbox",
+      "options": [
+        {
+          "value": "open_now",
+          "text": "Open Now",
+          "selected": false
+        },
+        {
+          "value": "OnlineReservations",
+          "text": "Reservations",
+          "selected": false
+        },
+        {
+          "value": "OnlineWaitlistReservation",
+          "text": "Offers Online Waitlist",
+          "selected": false
+        },
+        {
+          "value": "RestaurantsDelivery",
+          "text": "Offers Delivery",
+          "selected": false
+        },
+        {
+          "value": "RestaurantsTakeOut",
+          "text": "Offers Takeout",
+          "selected": false
+        },
+        {
+          "value": "WiFi.free",
+          "text": "Free Wi-Fi",
+          "selected": false
+        }
+      ]
+    }
+  },
+  "has_next_page": true,
+  "location": "Chicago, IL",
+  "location_resolved": {
+    "city": "Chicago",
+    "state": "IL",
+    "country": "US",
+    "latitude": 41.905159,
+    "longitude": -87.677765
+  },
+  "market": "us",
+  "next_page": 2,
+  "page": 1,
+  "page_size": 10,
+  "query": null,
+  "query_matched": true,
+  "related_searches": [
+    {
+      "name": "24 Hour Coffee Shops",
+      "url": "https://www.yelp.com/search?find_desc=24+Hour+Coffee+Shops&find_loc=Chicago%2C+IL"
+    },
+    {
+      "name": "Avocado Toast",
+      "url": "https://www.yelp.com/search?find_desc=Avocado+Toast&find_loc=Chicago%2C+IL"
+    },
+    {
+      "name": "Breakfast to Go",
+      "url": "https://www.yelp.com/search?find_desc=Breakfast+to+Go&find_loc=Chicago%2C+IL"
+    },
+    {
+      "name": "Butcher",
+      "url": "https://www.yelp.com/search?find_desc=Butcher&find_loc=Chicago%2C+IL"
+    },
+    {
+      "name": "Cappuccino",
+      "url": "https://www.yelp.com/search?find_desc=Cappuccino&find_loc=Chicago%2C+IL"
+    },
+    {
+      "name": "Chitterlings",
+      "url": "https://www.yelp.com/search?find_desc=Chitterlings&find_loc=Chicago%2C+IL"
+    },
+    {
+      "name": "Christmas Brunch",
+      "url": "https://www.yelp.com/search?find_desc=Christmas+Brunch&find_loc=Chicago%2C+IL"
+    },
+    {
+      "name": "Christmas Dinner",
+      "url": "https://www.yelp.com/search?find_desc=Christmas+Dinner&find_loc=Chicago%2C+IL"
+    },
+    {
+      "name": "Cinnamon Roll",
+      "url": "https://www.yelp.com/search?find_desc=Cinnamon+Roll&find_loc=Chicago%2C+IL"
+    },
+    {
+      "name": "Coffee & Tea",
+      "url": "https://www.yelp.com/search?find_desc=Coffee+%26+Tea&find_loc=Chicago%2C+IL"
+    },
+    {
+      "name": "Dim Sum",
+      "url": "https://www.yelp.com/search?find_desc=Dim+Sum&find_loc=Chicago%2C+IL"
+    },
+    {
+      "name": "Diners",
+      "url": "https://www.yelp.com/search?find_desc=Diners&find_loc=Chicago%2C+IL"
+    },
+    {
+      "name": "Drive Thru Coffee",
+      "url": "https://www.yelp.com/search?find_desc=Drive+Thru+Coffee&find_loc=Chicago%2C+IL"
+    },
+    {
+      "name": "Egg Sandwich",
+      "url": "https://www.yelp.com/search?find_desc=Egg+Sandwich&find_loc=Chicago%2C+IL"
+    },
+    {
+      "name": "French Onion Soup",
+      "url": "https://www.yelp.com/search?find_desc=French+Onion+Soup&find_loc=Chicago%2C+IL"
+    },
+    {
+      "name": "Fresh Turkey",
+      "url": "https://www.yelp.com/search?find_desc=Fresh+Turkey&find_loc=Chicago%2C+IL"
+    },
+    {
+      "name": "Gluten Free Breakfast",
+      "url": "https://www.yelp.com/search?find_desc=Gluten+Free+Breakfast&find_loc=Chicago%2C+IL"
+    },
+    {
+      "name": "Hot Pot",
+      "url": "https://www.yelp.com/search?find_desc=Hot+Pot&find_loc=Chicago%2C+IL"
+    },
+    {
+      "name": "Hotpot",
+      "url": "https://www.yelp.com/search?find_desc=Hotpot&find_loc=Chicago%2C+IL"
+    },
+    {
+      "name": "Laptop Friendly Cafe",
+      "url": "https://www.yelp.com/search?find_desc=Laptop+Friendly+Cafe&find_loc=Chicago%2C+IL"
+    },
+    {
+      "name": "Late Night Coffee Shops",
+      "url": "https://www.yelp.com/search?find_desc=Late+Night+Coffee+Shops&find_loc=Chicago%2C+IL"
+    },
+    {
+      "name": "Oatmeal",
+      "url": "https://www.yelp.com/search?find_desc=Oatmeal&find_loc=Chicago%2C+IL"
+    },
+    {
+      "name": "Pie Shop",
+      "url": "https://www.yelp.com/search?find_desc=Pie+Shop&find_loc=Chicago%2C+IL"
+    },
+    {
+      "name": "Polish Deli",
+      "url": "https://www.yelp.com/search?find_desc=Polish+Deli&find_loc=Chicago%2C+IL"
+    },
+    {
+      "name": "Quick Breakfast",
+      "url": "https://www.yelp.com/search?find_desc=Quick+Breakfast&find_loc=Chicago%2C+IL"
+    },
+    {
+      "name": "Quiet Place to Study",
+      "url": "https://www.yelp.com/search?find_desc=Quiet+Place+to+Study&find_loc=Chicago%2C+IL"
+    },
+    {
+      "name": "Smoked Turkey",
+      "url": "https://www.yelp.com/search?find_desc=Smoked+Turkey&find_loc=Chicago%2C+IL"
+    },
+    {
+      "name": "Study Cafe",
+      "url": "https://www.yelp.com/search?find_desc=Study+Cafe&find_loc=Chicago%2C+IL"
+    },
+    {
+      "name": "Study Spots",
+      "url": "https://www.yelp.com/search?find_desc=Study+Spots&find_loc=Chicago%2C+IL"
+    }
+  ],
+  "results": [
+    {
+      "position": 1,
+      "is_ad": false,
+      "id": "RPp-EYTy6a5pVR_YFwlQcA",
+      "alias": "foxtrot-chicago-35",
+      "name": "Foxtrot",
+      "url": "https://www.yelp.com/biz/foxtrot-chicago-35",
+      "rating": 5,
+      "review_count": 5,
+      "price": null,
+      "price_level": null,
+      "categories": [
+        {
+          "title": "Convenience Stores",
+          "alias": null
+        },
+        {
+          "title": "Coffee & Tea",
+          "alias": "coffee"
+        },
+        {
+          "title": "Ice Cream & Frozen Yogurt",
+          "alias": "icecream"
+        }
+      ],
+      "neighborhoods": [
+        "Near North Side"
+      ],
+      "address": "704 N Wabash Ave",
+      "city": "Chicago",
+      "phone": null,
+      "timezone": "America/Chicago",
+      "opening_hours": [
+        {
+          "day": "Monday",
+          "open": "06:00",
+          "close": "21:00"
+        },
+        {
+          "day": "Tuesday",
+          "open": "06:00",
+          "close": "21:00"
+        },
+        {
+          "day": "Wednesday",
+          "open": "06:00",
+          "close": "21:00"
+        },
+        {
+          "day": "Thursday",
+          "open": "06:00",
+          "close": "21:00"
+        },
+        {
+          "day": "Friday",
+          "open": "06:00",
+          "close": "21:00"
+        },
+        {
+          "day": "Saturday",
+          "open": "06:00",
+          "close": "21:00"
+        },
+        {
+          "day": "Sunday",
+          "open": "06:00",
+          "close": "21:00"
+        }
+      ],
+      "snippet": "This was an adorable little market and coffee shop. They have a variety of unique products including...",
+      "snippet_type": "review",
+      "highlights": [],
+      "tags": [],
+      "photos": [
+        "https://s3-media0.fl.yelpcdn.com/bphoto/Vq7ODgmY4iz0xjWEdKvUYA/ls.jpg"
+      ],
+      "alternate_names": [],
+      "is_service_area_business": false,
+      "is_yelp_guaranteed": false,
+      "has_verified_license": false
+    },
+    {
+      "position": 2,
+      "is_ad": false,
+      "id": "wj4KkXvKACFYNw7wKbdHWA",
+      "alias": "pedestrian-coffee-chicago",
+      "name": "Pedestrian Coffee",
+      "url": "https://www.yelp.com/biz/pedestrian-coffee-chicago",
+      "rating": 4.7,
+      "review_count": 100,
+      "price": "$$",
+      "price_level": 2,
+      "categories": [
+        {
+          "title": "Coffee & Tea",
+          "alias": "coffee"
+        },
+        {
+          "title": "Coffee Roasteries",
+          "alias": "coffeeroasteries"
+        },
+        {
+          "title": "Bakeries",
+          "alias": "bakeries"
+        }
+      ],
+      "neighborhoods": [
+        "Lakeview"
+      ],
+      "address": "939 W Belmont Ave",
+      "city": "Chicago",
+      "phone": null,
+      "timezone": "America/Chicago",
+      "opening_hours": [
+        {
+          "day": "Monday",
+          "open": "07:00",
+          "close": "17:30"
+        },
+        {
+          "day": "Tuesday",
+          "open": "07:00",
+          "close": "17:30"
+        },
+        {
+          "day": "Wednesday",
+          "open": "07:00",
+          "close": "17:30"
+        },
+        {
+          "day": "Thursday",
+          "open": "07:00",
+          "close": "17:30"
+        },
+        {
+          "day": "Friday",
+          "open": "07:00",
+          "close": "17:30"
+        },
+        {
+          "day": "Saturday",
+          "open": "08:00",
+          "close": "17:30"
+        },
+        {
+          "day": "Sunday",
+          "open": "08:00",
+          "close": "17:30"
+        }
+      ],
+      "snippet": "This is a great coffee shop with very kind baristas. There are several tables and study areas for...",
+      "snippet_type": "review",
+      "highlights": [],
+      "tags": [],
+      "photos": [
+        "https://s3-media0.fl.yelpcdn.com/bphoto/2_8VFUuTjrab1euv_4C6Dw/ls.jpg"
+      ],
+      "alternate_names": [],
+      "is_service_area_business": false,
+      "is_yelp_guaranteed": false,
+      "has_verified_license": false
+    },
+    {
+      "position": 3,
+      "is_ad": false,
+      "id": "7jGlW4CIWrK-b0obgvx_Rw",
+      "alias": "rare-tea-cellar-chicago-3",
+      "name": "Rare Tea Cellar",
+      "url": "https://www.yelp.com/biz/rare-tea-cellar-chicago-3",
+      "rating": 4.7,
+      "review_count": 6,
+      "price": "$$$",
+      "price_level": 3,
+      "categories": [
+        {
+          "title": "Coffee & Tea",
+          "alias": "coffee"
+        }
+      ],
+      "neighborhoods": [
+        "Lakeview"
+      ],
+      "address": "3701 N Ravenswood Ave",
+      "city": "Chicago",
+      "phone": null,
+      "timezone": "America/Chicago",
+      "opening_hours": [
+        {
+          "day": "Monday",
+          "open": "08:00",
+          "close": "16:00"
+        },
+        {
+          "day": "Tuesday",
+          "open": "08:00",
+          "close": "16:00"
+        },
+        {
+          "day": "Wednesday",
+          "open": "08:00",
+          "close": "16:00"
+        },
+        {
+          "day": "Thursday",
+          "open": "08:00",
+          "close": "16:00"
+        },
+        {
+          "day": "Friday",
+          "open": "08:00",
+          "close": "16:00"
+        }
+      ],
+      "snippet": "It's doesn't get any better than this. Their tea is amazing. I love complexly flavored teas, but they must not have any added artificial, or even…",
+      "snippet_type": "review",
+      "highlights": [],
+      "tags": [],
+      "photos": [
+        "https://s3-media0.fl.yelpcdn.com/bphoto/_409sM4-9EKDajbCM0lZVw/ls.jpg"
+      ],
+      "alternate_names": [],
+      "is_service_area_business": false,
+      "is_yelp_guaranteed": false,
+      "has_verified_license": false
+    },
+    {
+      "position": 4,
+      "is_ad": false,
+      "id": "PqY5HTQxM33kjxRGru5V5g",
+      "alias": "the-matcha-bar-kurimu-chicago",
+      "name": "The Matcha Bar Kurimu",
+      "url": "https://www.yelp.com/biz/the-matcha-bar-kurimu-chicago",
+      "rating": 4.7,
+      "review_count": 9,
+      "price": null,
+      "price_level": null,
+      "categories": [
+        {
+          "title": "Coffee & Tea",
+          "alias": "coffee"
+        }
+      ],
+      "neighborhoods": [
+        "University Village"
+      ],
+      "address": "1424 W Taylor St",
+      "city": "Chicago",
+      "phone": null,
+      "timezone": "America/Chicago",
+      "opening_hours": [
+        {
+          "day": "Monday",
+          "open": "09:00",
+          "close": "21:00"
+        },
+        {
+          "day": "Tuesday",
+          "open": "09:00",
+          "close": "21:00"
+        },
+        {
+          "day": "Wednesday",
+          "open": "09:00",
+          "close": "21:00"
+        },
+        {
+          "day": "Thursday",
+          "open": "09:00",
+          "close": "21:00"
+        },
+        {
+          "day": "Friday",
+          "open": "09:00",
+          "close": "21:00"
+        },
+        {
+          "day": "Saturday",
+          "open": "09:00",
+          "close": "21:00"
+        },
+        {
+          "day": "Sunday",
+          "open": "09:00",
+          "close": "21:00"
+        }
+      ],
+      "snippet": "this place seems relatively new and is in a shared space with onimaki. they serve specialty matchas like mango sticky rice matcha latte. it was…",
+      "snippet_type": "review",
+      "highlights": [],
+      "tags": [],
+      "photos": [
+        "https://s3-media0.fl.yelpcdn.com/bphoto/Frx2CFLecI-6CevKlp7oqw/ls.jpg"
+      ],
+      "alternate_names": [],
+      "is_service_area_business": false,
+      "is_yelp_guaranteed": false,
+      "has_verified_license": false
+    },
+    {
+      "position": 5,
+      "is_ad": false,
+      "id": "4pL3Ix8PyEwvRGC3Q9zmWA",
+      "alias": "the-coffee-and-tea-exchange-chicago-2",
+      "name": "The Coffee & Tea Exchange",
+      "url": "https://www.yelp.com/biz/the-coffee-and-tea-exchange-chicago-2",
+      "rating": 4.6,
+      "review_count": 396,
+      "price": "$$",
+      "price_level": 2,
+      "categories": [
+        {
+          "title": "Coffee & Tea",
+          "alias": "coffee"
+        },
+        {
+          "title": "Coffee Roasteries",
+          "alias": "coffeeroasteries"
+        },
+        {
+          "title": "Herbs & Spices",
+          "alias": null
+        }
+      ],
+      "neighborhoods": [
+        "Lakeview"
+      ],
+      "address": "3311 N Broadway",
+      "city": "Chicago",
+      "phone": null,
+      "timezone": "America/Chicago",
+      "opening_hours": [
+        {
+          "day": "Monday",
+          "open": "07:00",
+          "close": "19:00"
+        },
+        {
+          "day": "Tuesday",
+          "open": "07:00",
+          "close": "19:00"
+        },
+        {
+          "day": "Wednesday",
+          "open": "07:00",
+          "close": "19:00"
+        },
+        {
+          "day": "Thursday",
+          "open": "07:00",
+          "close": "19:00"
+        },
+        {
+          "day": "Friday",
+          "open": "07:00",
+          "close": "19:00"
+        },
+        {
+          "day": "Saturday",
+          "open": "08:00",
+          "close": "19:00"
+        },
+        {
+          "day": "Sunday",
+          "open": "08:00",
+          "close": "18:00"
+        }
+      ],
+      "snippet": "It is though a great place with great coffee so if you don't see a big line definitely get some.",
+      "snippet_type": "review",
+      "highlights": [],
+      "tags": [],
+      "photos": [
+        "https://s3-media0.fl.yelpcdn.com/bphoto/YaYxpcHC2bgcx0GzX6AfrA/ls.jpg"
+      ],
+      "alternate_names": [],
+      "is_service_area_business": false,
+      "is_yelp_guaranteed": false,
+      "has_verified_license": false
+    },
+    {
+      "position": 6,
+      "is_ad": false,
+      "id": "YzW_qmZ5E4Zlp4LcAuwNtQ",
+      "alias": "ritual-coffeehouse-chicago",
+      "name": "Ritual Coffeehouse",
+      "url": "https://www.yelp.com/biz/ritual-coffeehouse-chicago",
+      "rating": 4.5,
+      "review_count": 215,
+      "price": "$$",
+      "price_level": 2,
+      "categories": [
+        {
+          "title": "Coffee & Tea",
+          "alias": "coffee"
+        }
+      ],
+      "neighborhoods": [
+        "North Center",
+        "Lakeview"
+      ],
+      "address": "1821 W Irving Park Rd",
+      "city": "Chicago",
+      "phone": null,
+      "timezone": "America/Chicago",
+      "opening_hours": [
+        {
+          "day": "Monday",
+          "open": "07:00",
+          "close": "22:00"
+        },
+        {
+          "day": "Tuesday",
+          "open": "07:00",
+          "close": "22:00"
+        },
+        {
+          "day": "Wednesday",
+          "open": "07:00",
+          "close": "22:00"
+        },
+        {
+          "day": "Thursday",
+          "open": "07:00",
+          "close": "22:00"
+        },
+        {
+          "day": "Friday",
+          "open": "07:00",
+          "close": "22:00"
+        },
+        {
+          "day": "Saturday",
+          "open": "07:00",
+          "close": "22:00"
+        },
+        {
+          "day": "Sunday",
+          "open": "07:00",
+          "close": "22:00"
+        }
+      ],
+      "snippet": "Great place! Great coffee and fresh baked bake goods. Walk in go over to the turntable pick an album...",
+      "snippet_type": "review",
+      "highlights": [],
+      "tags": [],
+      "photos": [
+        "https://s3-media0.fl.yelpcdn.com/bphoto/eu_GNmfGEbcIYp9T8uQjLg/ls.jpg"
+      ],
+      "alternate_names": [],
+      "is_service_area_business": false,
+      "is_yelp_guaranteed": false,
+      "has_verified_license": false
+    },
+    {
+      "position": 7,
+      "is_ad": false,
+      "id": "sUWKv886Sv24sc8IZugUkQ",
+      "alias": "elevate-coffee-boystown-chicago-2",
+      "name": "Elevate Coffee - Boystown",
+      "url": "https://www.yelp.com/biz/elevate-coffee-boystown-chicago-2",
+      "rating": 4.5,
+      "review_count": 136,
+      "price": "$$",
+      "price_level": 2,
+      "categories": [
+        {
+          "title": "Coffee & Tea",
+          "alias": "coffee"
+        },
+        {
+          "title": "Sandwiches",
+          "alias": "sandwiches"
+        },
+        {
+          "title": "Donuts",
+          "alias": "donuts"
+        }
+      ],
+      "neighborhoods": [
+        "Lakeview"
+      ],
+      "address": "3344 N Halsted St",
+      "city": "Chicago",
+      "phone": null,
+      "timezone": "America/Chicago",
+      "opening_hours": [
+        {
+          "day": "Monday",
+          "open": "07:30",
+          "close": "18:00"
+        },
+        {
+          "day": "Tuesday",
+          "open": "07:30",
+          "close": "18:00"
+        },
+        {
+          "day": "Wednesday",
+          "open": "07:30",
+          "close": "18:00"
+        },
+        {
+          "day": "Thursday",
+          "open": "07:30",
+          "close": "18:00"
+        },
+        {
+          "day": "Friday",
+          "open": "07:30",
+          "close": "18:00"
+        },
+        {
+          "day": "Saturday",
+          "open": "07:30",
+          "close": "18:00"
+        },
+        {
+          "day": "Sunday",
+          "open": "07:30",
+          "close": "18:00"
+        }
+      ],
+      "snippet": "They offer really great coffee and espresso drinks. The scones were delicious and we're eager to try...",
+      "snippet_type": "review",
+      "highlights": [],
+      "tags": [],
+      "photos": [
+        "https://s3-media0.fl.yelpcdn.com/bphoto/x8aIu2Z5Qyuqg7jCkw2GKQ/ls.jpg"
+      ],
+      "alternate_names": [],
+      "is_service_area_business": false,
+      "is_yelp_guaranteed": false,
+      "has_verified_license": false
+    },
+    {
+      "position": 8,
+      "is_ad": false,
+      "id": "RJ15GOIUTEAfmmZufGGscw",
+      "alias": "standing-passengers-chicago",
+      "name": "Standing Passengers",
+      "url": "https://www.yelp.com/biz/standing-passengers-chicago",
+      "rating": 4.5,
+      "review_count": 165,
+      "price": "$$",
+      "price_level": 2,
+      "categories": [
+        {
+          "title": "Coffee & Tea",
+          "alias": "coffee"
+        },
+        {
+          "title": "Art Galleries",
+          "alias": null
+        }
+      ],
+      "neighborhoods": [
+        "Noble Square",
+        "West Town"
+      ],
+      "address": "1458 W Chicago Ave",
+      "city": "Chicago",
+      "phone": null,
+      "timezone": "America/Chicago",
+      "opening_hours": [
+        {
+          "day": "Monday",
+          "open": "07:00",
+          "close": "19:00"
+        },
+        {
+          "day": "Tuesday",
+          "open": "07:00",
+          "close": "19:00"
+        },
+        {
+          "day": "Wednesday",
+          "open": "07:00",
+          "close": "19:00"
+        },
+        {
+          "day": "Thursday",
+          "open": "07:00",
+          "close": "19:00"
+        },
+        {
+          "day": "Friday",
+          "open": "07:00",
+          "close": "19:00"
+        },
+        {
+          "day": "Saturday",
+          "open": "07:00",
+          "close": "19:00"
+        },
+        {
+          "day": "Sunday",
+          "open": "08:00",
+          "close": "19:00"
+        }
+      ],
+      "snippet": "Very friendly workers, great coffee by dark matter and awesome donuts by Do-Rite!",
+      "snippet_type": "review",
+      "highlights": [],
+      "tags": [],
+      "photos": [
+        "https://s3-media0.fl.yelpcdn.com/bphoto/t7KA8YasQj9orsHsvbPeVQ/ls.jpg"
+      ],
+      "alternate_names": [],
+      "is_service_area_business": false,
+      "is_yelp_guaranteed": false,
+      "has_verified_license": false
+    },
+    {
+      "position": 9,
+      "is_ad": false,
+      "id": "5Etkkvg50h2U2Kn5DG7xAg",
+      "alias": "altar-home-chicago",
+      "name": "Altar Home",
+      "url": "https://www.yelp.com/biz/altar-home-chicago",
+      "rating": 4.5,
+      "review_count": 23,
+      "price": null,
+      "price_level": null,
+      "categories": [
+        {
+          "title": "Home Decor",
+          "alias": null
+        },
+        {
+          "title": "Coffee & Tea",
+          "alias": "coffee"
+        }
+      ],
+      "neighborhoods": [
+        "Ukrainian Village",
+        "West Town"
+      ],
+      "address": "1858 W Chicago Ave",
+      "city": "Chicago",
+      "phone": null,
+      "timezone": "America/Chicago",
+      "opening_hours": [
+        {
+          "day": "Monday",
+          "open": "07:00",
+          "close": "16:00"
+        },
+        {
+          "day": "Tuesday",
+          "open": "07:00",
+          "close": "19:00"
+        },
+        {
+          "day": "Wednesday",
+          "open": "07:00",
+          "close": "19:00"
+        },
+        {
+          "day": "Thursday",
+          "open": "07:00",
+          "close": "19:00"
+        },
+        {
+          "day": "Friday",
+          "open": "07:00",
+          "close": "19:00"
+        },
+        {
+          "day": "Saturday",
+          "open": "08:00",
+          "close": "18:00"
+        },
+        {
+          "day": "Sunday",
+          "open": "08:00",
+          "close": "17:00"
+        }
+      ],
+      "snippet": "and unique concept to have such a breathtakingly beautiful space, coupled with a great coffee shop.",
+      "snippet_type": "review",
+      "highlights": [],
+      "tags": [],
+      "photos": [
+        "https://s3-media0.fl.yelpcdn.com/bphoto/w3G3rhFicwCSlirpR0J2rA/ls.jpg"
+      ],
+      "alternate_names": [],
+      "is_service_area_business": false,
+      "is_yelp_guaranteed": false,
+      "has_verified_license": false
+    },
+    {
+      "position": 10,
+      "is_ad": false,
+      "id": "w0dLQmd9IYDTdAz6FK2Szg",
+      "alias": "ground-up-chicago",
+      "name": "Ground Up",
+      "url": "https://www.yelp.com/biz/ground-up-chicago",
+      "rating": 4.5,
+      "review_count": 178,
+      "price": "$$",
+      "price_level": 2,
+      "categories": [
+        {
+          "title": "Coffee & Tea",
+          "alias": "coffee"
+        },
+        {
+          "title": "Bakeries",
+          "alias": "bakeries"
+        }
+      ],
+      "neighborhoods": [
+        "West Loop",
+        "Near West Side"
+      ],
+      "address": "900 W Van Buren St",
+      "city": "Chicago",
+      "phone": null,
+      "timezone": "America/Chicago",
+      "opening_hours": [
+        {
+          "day": "Monday",
+          "open": "06:00",
+          "close": "18:00"
+        },
+        {
+          "day": "Tuesday",
+          "open": "06:00",
+          "close": "18:00"
+        },
+        {
+          "day": "Wednesday",
+          "open": "06:00",
+          "close": "18:00"
+        },
+        {
+          "day": "Thursday",
+          "open": "06:00",
+          "close": "18:00"
+        },
+        {
+          "day": "Friday",
+          "open": "06:00",
+          "close": "18:00"
+        },
+        {
+          "day": "Saturday",
+          "open": "07:30",
+          "close": "17:00"
+        },
+        {
+          "day": "Sunday",
+          "open": "07:30",
+          "close": "17:00"
+        }
+      ],
+      "snippet": "So awesome to have a great coffee shop in the West Loop! The pastries and coffee are great and...",
+      "snippet_type": "review",
+      "highlights": [],
+      "tags": [],
+      "photos": [
+        "https://s3-media0.fl.yelpcdn.com/bphoto/NhERKmxJmG4c8qO1uQ5lgg/ls.jpg"
+      ],
+      "alternate_names": [],
+      "is_service_area_business": false,
+      "is_yelp_guaranteed": false,
+      "has_verified_license": false
+    }
+  ],
+  "source_url": "https://www.yelp.com/search?find_loc=Chicago%2C+IL&cflt=coffee&sortby=rating",
+  "total_pages": 11,
+  "total_results": 240
+}

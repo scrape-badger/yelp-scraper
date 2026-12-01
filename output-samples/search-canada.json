@@ -1,0 +1,1677 @@
+{
+  "ads": [],
+  "did_you_mean": null,
+  "fetched_at": "2026-12-01T21:00:24Z",
+  "fetched_utc": 1796158824.284,
+  "filters": {
+    "category": {
+      "title": "Category",
+      "type": "button",
+      "options": [
+        {
+          "value": "sushi",
+          "text": "Sushi Bars",
+          "selected": false
+        },
+        {
+          "value": "japanese",
+          "text": "Japanese",
+          "selected": false
+        },
+        {
+          "value": "ramen",
+          "text": "Ramen",
+          "selected": false
+        },
+        {
+          "value": "asianfusion",
+          "text": "Asian Fusion",
+          "selected": false
+        },
+        {
+          "value": "poke",
+          "text": "Poke",
+          "selected": false
+        },
+        {
+          "value": "restaurants",
+          "text": "Restaurants",
+          "selected": false
+        },
+        {
+          "value": "panasian",
+          "text": "Pan Asian",
+          "selected": false
+        },
+        {
+          "value": "thai",
+          "text": "Thai",
+          "selected": false
+        },
+        {
+          "value": "tapasmallplates",
+          "text": "Tapas/Small Plates",
+          "selected": false
+        },
+        {
+          "value": "seafood",
+          "text": "Seafood",
+          "selected": false
+        },
+        {
+          "value": "buffets",
+          "text": "Buffets",
+          "selected": false
+        },
+        {
+          "value": "salad",
+          "text": "Salad",
+          "selected": false
+        },
+        {
+          "value": "korean",
+          "text": "Korean",
+          "selected": false
+        },
+        {
+          "value": "steak",
+          "text": "Steakhouses",
+          "selected": false
+        },
+        {
+          "value": "soup",
+          "text": "Soup",
+          "selected": false
+        },
+        {
+          "value": "tapas",
+          "text": "Tapas Bars",
+          "selected": false
+        },
+        {
+          "value": "noodles",
+          "text": "Noodles",
+          "selected": false
+        },
+        {
+          "value": "fooddeliveryservices",
+          "text": "Food Delivery Services",
+          "selected": false
+        },
+        {
+          "value": "seafoodmarkets",
+          "text": "Seafood Markets",
+          "selected": false
+        },
+        {
+          "value": "food_court",
+          "text": "Food Court",
+          "selected": false
+        },
+        {
+          "value": "raw_food",
+          "text": "Live/Raw Food",
+          "selected": false
+        },
+        {
+          "value": "importedfood",
+          "text": "Imported Food",
+          "selected": false
+        },
+        {
+          "value": "hawaiian",
+          "text": "Hawaiian",
+          "selected": false
+        },
+        {
+          "value": "chinese",
+          "text": "Chinese",
+          "selected": false
+        },
+        {
+          "value": "beerbar",
+          "text": "Beer Bar",
+          "selected": false
+        },
+        {
+          "value": "bars",
+          "text": "Bars",
+          "selected": false
+        },
+        {
+          "value": "nightlife",
+          "text": "Nightlife",
+          "selected": false
+        },
+        {
+          "value": "peruvian",
+          "text": "Peruvian",
+          "selected": false
+        },
+        {
+          "value": "lounges",
+          "text": "Lounges",
+          "selected": false
+        },
+        {
+          "value": "karaoke",
+          "text": "Karaoke",
+          "selected": false
+        },
+        {
+          "value": "catering",
+          "text": "Caterers",
+          "selected": false
+        },
+        {
+          "value": "cocktailbars",
+          "text": "Cocktail Bars",
+          "selected": false
+        },
+        {
+          "value": "gourmet",
+          "text": "Specialty Food",
+          "selected": false
+        },
+        {
+          "value": "intlgrocery",
+          "text": "International Grocery",
+          "selected": false
+        }
+      ]
+    },
+    "diet": {
+      "title": "Dietary Restrictions",
+      "type": "button",
+      "options": [
+        {
+          "value": "vegan",
+          "text": "Vegan",
+          "selected": false
+        },
+        {
+          "value": "kosher",
+          "text": "Kosher",
+          "selected": false
+        }
+      ]
+    },
+    "features": {
+      "title": "Features",
+      "type": "checkbox",
+      "options": [
+        {
+          "value": "OutdoorSeating",
+          "text": "Outdoor Seating",
+          "selected": false
+        },
+        {
+          "value": "GoodForMeal.lunch",
+          "text": "Good for Lunch",
+          "selected": false
+        },
+        {
+          "value": "GoodForKids",
+          "text": "Good for Kids",
+          "selected": false
+        },
+        {
+          "value": "RestaurantsGoodForGroups",
+          "text": "Good for Groups",
+          "selected": false
+        },
+        {
+          "value": "DogsAllowed",
+          "text": "Dogs Allowed",
+          "selected": false
+        },
+        {
+          "value": "Alcohol.full_bar",
+          "text": "Full Bar",
+          "selected": false
+        },
+        {
+          "value": "GoodForMeal.brunch",
+          "text": "Good for Brunch",
+          "selected": false
+        },
+        {
+          "value": "RestaurantsReservations",
+          "text": "Takes Reservations",
+          "selected": false
+        },
+        {
+          "value": "open_time",
+          "text": "Open At",
+          "selected": false
+        },
+        {
+          "value": "GoodForMeal.breakfast",
+          "text": "Good for Breakfast",
+          "selected": false
+        },
+        {
+          "value": "BusinessAcceptsApplePay",
+          "text": "Accepts Apple Pay",
+          "selected": false
+        },
+        {
+          "value": "BusinessAcceptsBitcoin",
+          "text": "Accepts Cryptocurrency",
+          "selected": false
+        },
+        {
+          "value": "BusinessAcceptsCreditCards",
+          "text": "Accepts Credit Cards",
+          "selected": false
+        },
+        {
+          "value": "BusinessOpenToAll",
+          "text": "Open to All",
+          "selected": false
+        },
+        {
+          "value": "ByAppointmentOnly",
+          "text": "By Appointment Only",
+          "selected": false
+        },
+        {
+          "value": "CoatCheck",
+          "text": "Coat Check",
+          "selected": false
+        },
+        {
+          "value": "FlowerDelivery",
+          "text": "Flower Delivery",
+          "selected": false
+        },
+        {
+          "value": "GenderNeutralRestrooms",
+          "text": "Gender Neutral Restrooms",
+          "selected": false
+        },
+        {
+          "value": "HasTV",
+          "text": "Has TV",
+          "selected": false
+        },
+        {
+          "value": "hottest_new_opening",
+          "text": "Hot and New",
+          "selected": false
+        },
+        {
+          "value": "LikedByForties",
+          "text": "Liked by 40-Somethings",
+          "selected": false
+        },
+        {
+          "value": "LikedByThirties",
+          "text": "Liked by 30-Somethings",
+          "selected": false
+        },
+        {
+          "value": "LikedByTwenties",
+          "text": "Liked by 20-Somethings",
+          "selected": false
+        },
+        {
+          "value": "LikedByVegetarians",
+          "text": "Liked by Vegetarians",
+          "selected": false
+        },
+        {
+          "value": "offers_booking_task",
+          "text": "Service Booking Enabled",
+          "selected": false
+        },
+        {
+          "value": "OnlineMessageThisBusiness",
+          "text": "Request a Quote",
+          "selected": false
+        },
+        {
+          "value": "Open24Hours",
+          "text": "Open 24 Hours",
+          "selected": false
+        },
+        {
+          "value": "CheapDelivery",
+          "text": "Low Delivery Fee",
+          "selected": false
+        },
+        {
+          "value": "FastDelivery",
+          "text": "Fast Delivery",
+          "selected": false
+        },
+        {
+          "value": "FreeDelivery",
+          "text": "Free Delivery",
+          "selected": false
+        },
+        {
+          "value": "PlatformOnlineBooking",
+          "text": "Online Booking",
+          "selected": false
+        },
+        {
+          "value": "PlatformPreviouslyOrdered",
+          "text": "Order Again",
+          "selected": false
+        },
+        {
+          "value": "PlatformSpaBooking",
+          "text": "Accepts Online Appointments",
+          "selected": false
+        },
+        {
+          "value": "RestaurantsTableService",
+          "text": "Waiter Service",
+          "selected": false
+        },
+        {
+          "value": "WheelchairAccessible",
+          "text": "Wheelchair Accessible",
+          "selected": false
+        },
+        {
+          "value": "Alcohol.beer_and_wine",
+          "text": "Beer & Wine Only",
+          "selected": false
+        },
+        {
+          "value": "HappyHour",
+          "text": "Good For Happy Hour",
+          "selected": false
+        },
+        {
+          "value": "GoodForMeal.dessert",
+          "text": "Good for Dessert",
+          "selected": false
+        },
+        {
+          "value": "GoodForMeal.latenight",
+          "text": "Good for Late Night",
+          "selected": false
+        },
+        {
+          "value": "Music.dj",
+          "text": "Music: DJ",
+          "selected": false
+        },
+        {
+          "value": "Music.jukebox",
+          "text": "Music: Jukebox",
+          "selected": false
+        },
+        {
+          "value": "Music.karaoke",
+          "text": "Music: Karaoke",
+          "selected": false
+        },
+        {
+          "value": "Music.live",
+          "text": "Music: Live",
+          "selected": false
+        },
+        {
+          "value": "BusinessParking.street",
+          "text": "Street Parking",
+          "selected": false
+        },
+        {
+          "value": "BusinessParking.garage",
+          "text": "Garage Parking",
+          "selected": false
+        },
+        {
+          "value": "BusinessParking.valet",
+          "text": "Valet Parking",
+          "selected": false
+        },
+        {
+          "value": "BusinessParking.lot",
+          "text": "Private Lot Parking",
+          "selected": false
+        },
+        {
+          "value": "BusinessParking.validated",
+          "text": "Validated Parking",
+          "selected": false
+        },
+        {
+          "value": "Smoking.no",
+          "text": "Smoking: No",
+          "selected": false
+        },
+        {
+          "value": "Smoking.outdoor",
+          "text": "Smoking: Outdoor Area / Patio Only",
+          "selected": false
+        },
+        {
+          "value": "Smoking.yes",
+          "text": "Smoking: Yes",
+          "selected": false
+        },
+        {
+          "value": "WiFi.free",
+          "text": "Free Wi-Fi",
+          "selected": false
+        },
+        {
+          "value": "WiFi.paid",
+          "text": "Paid Wi-Fi",
+          "selected": false
+        }
+      ]
+    },
+    "price": {
+      "title": "Price",
+      "type": "groupedFilterToggle",
+      "options": [
+        {
+          "value": "RestaurantsPriceRange2.1",
+          "text": "$",
+          "selected": false
+        },
+        {
+          "value": "RestaurantsPriceRange2.2",
+          "text": "$$",
+          "selected": false
+        },
+        {
+          "value": "RestaurantsPriceRange2.3",
+          "text": "$$$",
+          "selected": false
+        },
+        {
+          "value": "RestaurantsPriceRange2.4",
+          "text": "$$$$",
+          "selected": false
+        }
+      ]
+    },
+    "sort": {
+      "title": "Sort:",
+      "type": "radio",
+      "options": [
+        {
+          "value": "recommended",
+          "text": "Recommended",
+          "selected": true
+        },
+        {
+          "value": "rating",
+          "text": "Highest Rated",
+          "selected": false
+        },
+        {
+          "value": "review_count",
+          "text": "Most Reviewed",
+          "selected": false
+        }
+      ]
+    },
+    "suggested": {
+      "title": "Suggested",
+      "type": "checkbox",
+      "options": [
+        {
+          "value": "open_now",
+          "text": "Open Now",
+          "selected": false
+        },
+        {
+          "value": "OnlineReservations",
+          "text": "Reservations",
+          "selected": false
+        },
+        {
+          "value": "OnlineWaitlistReservation",
+          "text": "Offers Online Waitlist",
+          "selected": false
+        },
+        {
+          "value": "RestaurantsDelivery",
+          "text": "Offers Delivery",
+          "selected": false
+        },
+        {
+          "value": "RestaurantsTakeOut",
+          "text": "Offers Takeout",
+          "selected": false
+        },
+        {
+          "value": "GoodForMeal.dinner",
+          "text": "Good for Dinner",
+          "selected": false
+        }
+      ]
+    }
+  },
+  "has_next_page": true,
+  "location": "Toronto, ON",
+  "location_resolved": {
+    "city": "Toronto",
+    "state": "ON",
+    "country": "CA",
+    "latitude": 43.64547,
+    "longitude": -79.422226
+  },
+  "market": "ca",
+  "next_page": 2,
+  "page": 1,
+  "page_size": 10,
+  "query": "sushi",
+  "query_matched": true,
+  "related_searches": [
+    {
+      "name": "All You Can Eat Sushi in Toronto, Ontario",
+      "url": "https://www.yelp.ca/search?find_desc=All+You+Can+Eat+Sushi&find_loc=Toronto%2C+ON"
+    },
+    {
+      "name": "Ayce Sushi in Toronto, Ontario",
+      "url": "https://www.yelp.ca/search?find_desc=Ayce+Sushi&find_loc=Toronto%2C+ON"
+    },
+    {
+      "name": "Conveyor Belt Sushi in Toronto, Ontario",
+      "url": "https://www.yelp.ca/search?find_desc=Conveyor+Belt+Sushi&find_loc=Toronto%2C+ON"
+    },
+    {
+      "name": "Sashimi in Toronto, Ontario",
+      "url": "https://www.yelp.ca/search?find_desc=Sashimi&find_loc=Toronto%2C+ON"
+    },
+    {
+      "name": "Omakase in Toronto, Ontario",
+      "url": "https://www.yelp.ca/search?find_desc=Omakase&find_loc=Toronto%2C+ON"
+    },
+    {
+      "name": "Japanese Restaurant in Toronto, Ontario",
+      "url": "https://www.yelp.ca/search?find_desc=Japanese+Restaurant&find_loc=Toronto%2C+ON"
+    },
+    {
+      "name": "Korean Food in Toronto, Ontario",
+      "url": "https://www.yelp.ca/search?find_desc=Korean+Food&find_loc=Toronto%2C+ON"
+    },
+    {
+      "name": "Udon in Toronto, Ontario",
+      "url": "https://www.yelp.ca/search?find_desc=Udon&find_loc=Toronto%2C+ON"
+    },
+    {
+      "name": "Oysters in Toronto, Ontario",
+      "url": "https://www.yelp.ca/search?find_desc=Oysters&find_loc=Toronto%2C+ON"
+    },
+    {
+      "name": "Lobster in Toronto, Ontario",
+      "url": "https://www.yelp.ca/search?find_desc=Lobster&find_loc=Toronto%2C+ON"
+    },
+    {
+      "name": "Brunch in Toronto, Ontario",
+      "url": "https://www.yelp.ca/search?find_desc=Brunch&find_loc=Toronto%2C+ON"
+    },
+    {
+      "name": "Vegetarian Food in Toronto, Ontario",
+      "url": "https://www.yelp.ca/search?find_desc=Vegetarian+Food&find_loc=Toronto%2C+ON"
+    },
+    {
+      "name": "Dim Sum in Toronto, Ontario",
+      "url": "https://www.yelp.ca/search?find_desc=Dim+Sum&find_loc=Toronto%2C+ON"
+    },
+    {
+      "name": "Poke in Toronto, Ontario",
+      "url": "https://www.yelp.ca/search?find_desc=Poke&find_loc=Toronto%2C+ON"
+    },
+    {
+      "name": "Steakhouses in Toronto, Ontario",
+      "url": "https://www.yelp.ca/search?find_desc=Steakhouses&find_loc=Toronto%2C+ON"
+    },
+    {
+      "name": "Hawaiian Food in Toronto, Ontario",
+      "url": "https://www.yelp.ca/search?find_desc=Hawaiian+Food&find_loc=Toronto%2C+ON"
+    },
+    {
+      "name": "Gluten Free Restaurants in Toronto, Ontario",
+      "url": "https://www.yelp.ca/search?find_desc=Gluten+Free+Restaurants&find_loc=Toronto%2C+ON"
+    },
+    {
+      "name": "Vegan Restaurants in Toronto, Ontario",
+      "url": "https://www.yelp.ca/search?find_desc=Vegan+Restaurants&find_loc=Toronto%2C+ON"
+    },
+    {
+      "name": "Izakaya in Toronto, Ontario",
+      "url": "https://www.yelp.ca/search?find_desc=Izakaya&find_loc=Toronto%2C+ON"
+    },
+    {
+      "name": "Soup in Toronto, Ontario",
+      "url": "https://www.yelp.ca/search?find_desc=Soup&find_loc=Toronto%2C+ON"
+    },
+    {
+      "name": "Soup Dumplings in Toronto, Ontario",
+      "url": "https://www.yelp.ca/search?find_desc=Soup+Dumplings&find_loc=Toronto%2C+ON"
+    },
+    {
+      "name": "BBQ Restaurants in Toronto, Ontario",
+      "url": "https://www.yelp.ca/search?find_desc=BBQ+Restaurants&find_loc=Toronto%2C+ON"
+    },
+    {
+      "name": "Teriyaki in Toronto, Ontario",
+      "url": "https://www.yelp.ca/search?find_desc=Teriyaki&find_loc=Toronto%2C+ON"
+    },
+    {
+      "name": "Salad in Toronto, Ontario",
+      "url": "https://www.yelp.ca/search?find_desc=Salad&find_loc=Toronto%2C+ON"
+    },
+    {
+      "name": "Yakitori in Toronto, Ontario",
+      "url": "https://www.yelp.ca/search?find_desc=Yakitori&find_loc=Toronto%2C+ON"
+    },
+    {
+      "name": "Italian in Toronto, Ontario",
+      "url": "https://www.yelp.ca/search?find_desc=Italian&find_loc=Toronto%2C+ON"
+    },
+    {
+      "name": "Taiwanese Food in Toronto, Ontario",
+      "url": "https://www.yelp.ca/search?find_desc=Taiwanese+Food&find_loc=Toronto%2C+ON"
+    },
+    {
+      "name": "American Food in Toronto, Ontario",
+      "url": "https://www.yelp.ca/search?find_desc=American+Food&find_loc=Toronto%2C+ON"
+    },
+    {
+      "name": "Filipino Food in Toronto, Ontario",
+      "url": "https://www.yelp.ca/search?find_desc=Filipino+Food&find_loc=Toronto%2C+ON"
+    },
+    {
+      "name": "Shabu in Toronto, Ontario",
+      "url": "https://www.yelp.ca/search?find_desc=Shabu&find_loc=Toronto%2C+ON"
+    },
+    {
+      "name": "Banh Mi in Toronto, Ontario",
+      "url": "https://www.yelp.ca/search?find_desc=Banh+Mi&find_loc=Toronto%2C+ON"
+    },
+    {
+      "name": "Vietnamese in Toronto, Ontario",
+      "url": "https://www.yelp.ca/search?find_desc=Vietnamese&find_loc=Toronto%2C+ON"
+    },
+    {
+      "name": "Indian Food in Toronto, Ontario",
+      "url": "https://www.yelp.ca/search?find_desc=Indian+Food&find_loc=Toronto%2C+ON"
+    },
+    {
+      "name": "Boba in Toronto, Ontario",
+      "url": "https://www.yelp.ca/search?find_desc=Boba&find_loc=Toronto%2C+ON"
+    },
+    {
+      "name": "Peking Duck in Toronto, Ontario",
+      "url": "https://www.yelp.ca/search?find_desc=Peking+Duck&find_loc=Toronto%2C+ON"
+    },
+    {
+      "name": "Foodie Restaurants in Toronto, Ontario",
+      "url": "https://www.yelp.ca/search?find_desc=Foodie+Restaurants&find_loc=Toronto%2C+ON"
+    },
+    {
+      "name": "Mediterranean Food in Toronto, Ontario",
+      "url": "https://www.yelp.ca/search?find_desc=Mediterranean+Food&find_loc=Toronto%2C+ON"
+    },
+    {
+      "name": "Korean Fried Chicken in Toronto, Ontario",
+      "url": "https://www.yelp.ca/search?find_desc=Korean+Fried+Chicken&find_loc=Toronto%2C+ON"
+    },
+    {
+      "name": "Fish & Chips in Toronto, Ontario",
+      "url": "https://www.yelp.ca/search?find_desc=Fish+%26+Chips&find_loc=Toronto%2C+ON"
+    },
+    {
+      "name": "Cocktails in Toronto, Ontario",
+      "url": "https://www.yelp.ca/search?find_desc=Cocktails&find_loc=Toronto%2C+ON"
+    },
+    {
+      "name": "Salmon in Toronto, Ontario",
+      "url": "https://www.yelp.ca/search?find_desc=Salmon&find_loc=Toronto%2C+ON"
+    },
+    {
+      "name": "Korean BBQ All You Can Eat in Toronto, Ontario",
+      "url": "https://www.yelp.ca/search?find_desc=Korean+BBQ+All+You+Can+Eat&find_loc=Toronto%2C+ON"
+    },
+    {
+      "name": "Fish Tacos in Toronto, Ontario",
+      "url": "https://www.yelp.ca/search?find_desc=Fish+Tacos&find_loc=Toronto%2C+ON"
+    },
+    {
+      "name": "Clam Chowder in Toronto, Ontario",
+      "url": "https://www.yelp.ca/search?find_desc=Clam+Chowder&find_loc=Toronto%2C+ON"
+    },
+    {
+      "name": "Noodle Soup in Toronto, Ontario",
+      "url": "https://www.yelp.ca/search?find_desc=Noodle+Soup&find_loc=Toronto%2C+ON"
+    },
+    {
+      "name": "Pad Thai in Toronto, Ontario",
+      "url": "https://www.yelp.ca/search?find_desc=Pad+Thai&find_loc=Toronto%2C+ON"
+    },
+    {
+      "name": "Fish Restaurants in Toronto, Ontario",
+      "url": "https://www.yelp.ca/search?find_desc=Fish+Restaurants&find_loc=Toronto%2C+ON"
+    },
+    {
+      "name": "Breweries in Toronto, Ontario",
+      "url": "https://www.yelp.ca/search?find_desc=Breweries&find_loc=Toronto%2C+ON"
+    },
+    {
+      "name": "Rooftop Restaurant in Toronto, Ontario",
+      "url": "https://www.yelp.ca/search?find_desc=Rooftop+Restaurant&find_loc=Toronto%2C+ON"
+    },
+    {
+      "name": "Crab Legs in Toronto, Ontario",
+      "url": "https://www.yelp.ca/search?find_desc=Crab+Legs&find_loc=Toronto%2C+ON"
+    },
+    {
+      "name": "Sandwiches in Toronto, Ontario",
+      "url": "https://www.yelp.ca/search?find_desc=Sandwiches&find_loc=Toronto%2C+ON"
+    },
+    {
+      "name": "Casual Dinner in Toronto, Ontario",
+      "url": "https://www.yelp.ca/search?find_desc=Casual+Dinner&find_loc=Toronto%2C+ON"
+    },
+    {
+      "name": "Fried Rice in Toronto, Ontario",
+      "url": "https://www.yelp.ca/search?find_desc=Fried+Rice&find_loc=Toronto%2C+ON"
+    },
+    {
+      "name": "Seafood Markets in Toronto, Ontario",
+      "url": "https://www.yelp.ca/search?find_desc=Seafood+Markets&find_loc=Toronto%2C+ON"
+    },
+    {
+      "name": "Top Restaurants in Toronto, Ontario",
+      "url": "https://www.yelp.ca/search?find_desc=Top+Restaurants&find_loc=Toronto%2C+ON"
+    },
+    {
+      "name": "Cocktail Bars in Toronto, Ontario",
+      "url": "https://www.yelp.ca/search?find_desc=Cocktail+Bars&find_loc=Toronto%2C+ON"
+    },
+    {
+      "name": "Donuts in Toronto, Ontario",
+      "url": "https://www.yelp.ca/search?find_desc=Donuts&find_loc=Toronto%2C+ON"
+    },
+    {
+      "name": "Chicken Wings in Toronto, Ontario",
+      "url": "https://www.yelp.ca/search?find_desc=Chicken+Wings&find_loc=Toronto%2C+ON"
+    },
+    {
+      "name": "Teriyaki Chicken in Toronto, Ontario",
+      "url": "https://www.yelp.ca/search?find_desc=Teriyaki+Chicken&find_loc=Toronto%2C+ON"
+    },
+    {
+      "name": "Soul Food in Toronto, Ontario",
+      "url": "https://www.yelp.ca/search?find_desc=Soul+Food&find_loc=Toronto%2C+ON"
+    },
+    {
+      "name": "Pasta in Toronto, Ontario",
+      "url": "https://www.yelp.ca/search?find_desc=Pasta&find_loc=Toronto%2C+ON"
+    },
+    {
+      "name": "Family Friendly Restaurants in Toronto, Ontario",
+      "url": "https://www.yelp.ca/search?find_desc=Family+Friendly+Restaurants&find_loc=Toronto%2C+ON"
+    },
+    {
+      "name": "Wine Bars in Toronto, Ontario",
+      "url": "https://www.yelp.ca/search?find_desc=Wine+Bars&find_loc=Toronto%2C+ON"
+    },
+    {
+      "name": "Pancakes in Toronto, Ontario",
+      "url": "https://www.yelp.ca/search?find_desc=Pancakes&find_loc=Toronto%2C+ON"
+    },
+    {
+      "name": "Asian Fusion in Toronto, Ontario",
+      "url": "https://www.yelp.ca/search?find_desc=Asian+Fusion&find_loc=Toronto%2C+ON"
+    },
+    {
+      "name": "Coffee & Tea in Toronto, Ontario",
+      "url": "https://www.yelp.ca/search?find_desc=Coffee+%26+Tea&find_loc=Toronto%2C+ON"
+    },
+    {
+      "name": "Appetizers in Toronto, Ontario",
+      "url": "https://www.yelp.ca/search?find_desc=Appetizers&find_loc=Toronto%2C+ON"
+    },
+    {
+      "name": "Cheap Dinner in Toronto, Ontario",
+      "url": "https://www.yelp.ca/search?find_desc=Cheap+Dinner&find_loc=Toronto%2C+ON"
+    },
+    {
+      "name": "Fast Casual in Toronto, Ontario",
+      "url": "https://www.yelp.ca/search?find_desc=Fast+Casual&find_loc=Toronto%2C+ON"
+    },
+    {
+      "name": "Fast Food in Toronto, Ontario",
+      "url": "https://www.yelp.ca/search?find_desc=Fast+Food&find_loc=Toronto%2C+ON"
+    },
+    {
+      "name": "Thai Food in Toronto, Ontario",
+      "url": "https://www.yelp.ca/search?find_desc=Thai+Food&find_loc=Toronto%2C+ON"
+    },
+    {
+      "name": "Rice Bowl in Toronto, Ontario",
+      "url": "https://www.yelp.ca/search?find_desc=Rice+Bowl&find_loc=Toronto%2C+ON"
+    },
+    {
+      "name": "Japanese Food in Toronto, Ontario",
+      "url": "https://www.yelp.ca/search?find_desc=Japanese+Food&find_loc=Toronto%2C+ON"
+    },
+    {
+      "name": "Vietnamese Food in Toronto, Ontario",
+      "url": "https://www.yelp.ca/search?find_desc=Vietnamese+Food&find_loc=Toronto%2C+ON"
+    },
+    {
+      "name": "Dance Clubs in Toronto, Ontario",
+      "url": "https://www.yelp.ca/search?find_desc=Dance+Clubs&find_loc=Toronto%2C+ON"
+    }
+  ],
+  "results": [
+    {
+      "position": 1,
+      "is_ad": false,
+      "id": "BPKtVKuEfubfU2LZFSlf1w",
+      "alias": "gurume-sushi-toronto-2",
+      "name": "Gurume Sushi",
+      "url": "https://www.yelp.ca/biz/gurume-sushi-toronto-2",
+      "rating": 4.7,
+      "review_count": 98,
+      "price": null,
+      "price_level": null,
+      "categories": [
+        {
+          "title": "Sushi Bars",
+          "alias": "sushi"
+        },
+        {
+          "title": "Japanese",
+          "alias": "japanese"
+        },
+        {
+          "title": "Korean",
+          "alias": "korean"
+        }
+      ],
+      "neighborhoods": [
+        "Church-Yonge Corridor",
+        "Church-Wellesley Village",
+        "Downtown Core"
+      ],
+      "address": "45 Carlton Street",
+      "city": "Toronto",
+      "phone": null,
+      "timezone": "America/New_York",
+      "opening_hours": [
+        {
+          "day": "Monday",
+          "open": "16:00",
+          "close": "22:45"
+        },
+        {
+          "day": "Tuesday",
+          "open": "16:00",
+          "close": "22:45"
+        },
+        {
+          "day": "Wednesday",
+          "open": "16:00",
+          "close": "22:45"
+        },
+        {
+          "day": "Thursday",
+          "open": "16:00",
+          "close": "22:45"
+        },
+        {
+          "day": "Friday",
+          "open": "12:00",
+          "close": "22:45"
+        },
+        {
+          "day": "Saturday",
+          "open": "12:00",
+          "close": "22:45"
+        },
+        {
+          "day": "Sunday",
+          "open": "12:00",
+          "close": "22:45"
+        }
+      ],
+      "snippet": "This was some of the best, most fresh sushi I've ever had!!! Much better that Morimotos!!!",
+      "snippet_type": "review",
+      "highlights": [],
+      "tags": [],
+      "photos": [
+        "https://s3-media0.fl.yelpcdn.com/bphoto/yiKIx-ys15WrJqJcnfy3KQ/ls.jpg"
+      ],
+      "alternate_names": [],
+      "is_service_area_business": false,
+      "is_yelp_guaranteed": false,
+      "has_verified_license": false
+    },
+    {
+      "position": 2,
+      "is_ad": false,
+      "id": "hDy-uY7Vy_TZdGBzw59lhA",
+      "alias": "saku-sushi-toronto-2",
+      "name": "Saku Sushi",
+      "url": "https://www.yelp.ca/biz/saku-sushi-toronto-2",
+      "rating": 4.1,
+      "review_count": 577,
+      "price": "$$",
+      "price_level": 2,
+      "categories": [
+        {
+          "title": "Sushi Bars",
+          "alias": "sushi"
+        },
+        {
+          "title": "Japanese",
+          "alias": "japanese"
+        }
+      ],
+      "neighborhoods": [
+        "Alexandra Park",
+        "Queen Street West"
+      ],
+      "address": "478 Queen Street W",
+      "city": "Toronto",
+      "phone": null,
+      "timezone": "America/New_York",
+      "opening_hours": [
+        {
+          "day": "Monday",
+          "open": "11:30",
+          "close": "22:30"
+        },
+        {
+          "day": "Tuesday",
+          "open": "11:30",
+          "close": "22:30"
+        },
+        {
+          "day": "Wednesday",
+          "open": "11:30",
+          "close": "22:30"
+        },
+        {
+          "day": "Thursday",
+          "open": "11:30",
+          "close": "22:30"
+        },
+        {
+          "day": "Friday",
+          "open": "11:30",
+          "close": "23:30"
+        },
+        {
+          "day": "Saturday",
+          "open": "12:00",
+          "close": "23:30"
+        },
+        {
+          "day": "Sunday",
+          "open": "12:00",
+          "close": "22:30"
+        }
+      ],
+      "snippet": "Awesome and fresh sushi, cool decor, and playing Tribe Called Quest. What could be better?",
+      "snippet_type": "review",
+      "highlights": [],
+      "tags": [],
+      "photos": [
+        "https://s3-media0.fl.yelpcdn.com/bphoto/mv9B6Yq3iNvNjB0wh8YKDg/ls.jpg"
+      ],
+      "alternate_names": [],
+      "is_service_area_business": false,
+      "is_yelp_guaranteed": false,
+      "has_verified_license": false
+    },
+    {
+      "position": 3,
+      "is_ad": false,
+      "id": "hGttovMZZQ0nnVYyn0l9dA",
+      "alias": "yakiniku-legend-toronto",
+      "name": "Yakiniku Legend",
+      "url": "https://www.yelp.ca/biz/yakiniku-legend-toronto",
+      "rating": 4.5,
+      "review_count": 64,
+      "price": "$$$",
+      "price_level": 3,
+      "categories": [
+        {
+          "title": "Japanese",
+          "alias": "japanese"
+        },
+        {
+          "title": "Barbeque",
+          "alias": null
+        },
+        {
+          "title": "Seafood",
+          "alias": "seafood"
+        }
+      ],
+      "neighborhoods": [
+        "Downtown Core"
+      ],
+      "address": "35 McCaul St",
+      "city": "Toronto",
+      "phone": null,
+      "timezone": "America/New_York",
+      "opening_hours": [
+        {
+          "day": "Monday",
+          "open": "12:00",
+          "close": "00:00"
+        },
+        {
+          "day": "Tuesday",
+          "open": "12:00",
+          "close": "00:00"
+        },
+        {
+          "day": "Wednesday",
+          "open": "12:00",
+          "close": "00:00"
+        },
+        {
+          "day": "Thursday",
+          "open": "12:00",
+          "close": "00:00"
+        },
+        {
+          "day": "Friday",
+          "open": "12:00",
+          "close": "00:00"
+        },
+        {
+          "day": "Saturday",
+          "open": "12:00",
+          "close": "00:00"
+        },
+        {
+          "day": "Sunday",
+          "open": "12:00",
+          "close": "00:00"
+        }
+      ],
+      "snippet": "We ordered a great combination of vegetables, appetizers, sushi rolls and meat for the grill.",
+      "snippet_type": "review",
+      "highlights": [],
+      "tags": [
+        "Live wait time: 0 mins"
+      ],
+      "photos": [
+        "https://s3-media0.fl.yelpcdn.com/bphoto/svvnODn7UArSIdNi5blr8g/ls.jpg"
+      ],
+      "alternate_names": [],
+      "is_service_area_business": false,
+      "is_yelp_guaranteed": false,
+      "has_verified_license": false
+    },
+    {
+      "position": 4,
+      "is_ad": false,
+      "id": "Cuu0fyDYkmlMBwe1Ow1rGQ",
+      "alias": "yuzuki-fish-market-toronto",
+      "name": "Yuzuki Fish Market",
+      "url": "https://www.yelp.ca/biz/yuzuki-fish-market-toronto",
+      "rating": 4.4,
+      "review_count": 37,
+      "price": null,
+      "price_level": null,
+      "categories": [
+        {
+          "title": "Seafood Markets",
+          "alias": "seafoodmarkets"
+        }
+      ],
+      "neighborhoods": [
+        "Entertainment District",
+        "Downtown Core",
+        "Waterfront Communities-The Island"
+      ],
+      "address": "119 Spadina Avenue",
+      "city": "Toronto",
+      "phone": null,
+      "timezone": "America/New_York",
+      "opening_hours": [
+        {
+          "day": "Monday",
+          "open": "11:30",
+          "close": "20:00"
+        },
+        {
+          "day": "Tuesday",
+          "open": "11:30",
+          "close": "20:00"
+        },
+        {
+          "day": "Wednesday",
+          "open": "11:30",
+          "close": "20:00"
+        },
+        {
+          "day": "Thursday",
+          "open": "11:30",
+          "close": "20:00"
+        },
+        {
+          "day": "Friday",
+          "open": "11:30",
+          "close": "20:00"
+        },
+        {
+          "day": "Saturday",
+          "open": "11:30",
+          "close": "20:00"
+        },
+        {
+          "day": "Sunday",
+          "open": "11:30",
+          "close": "20:00"
+        }
+      ],
+      "snippet": "Ultra fresh sushi and sashimi in a hidden location. Probably in the top 1% of sushi places in...",
+      "snippet_type": "review",
+      "highlights": [],
+      "tags": [],
+      "photos": [
+        "https://s3-media0.fl.yelpcdn.com/bphoto/iNxdGSIqThlxSKU9ljSnTA/ls.jpg"
+      ],
+      "alternate_names": [],
+      "is_service_area_business": false,
+      "is_yelp_guaranteed": false,
+      "has_verified_license": false
+    },
+    {
+      "position": 5,
+      "is_ad": false,
+      "id": "-4KzU2tqKdeQwVCQkCjL6g",
+      "alias": "shinji-toronto",
+      "name": "Shinji",
+      "url": "https://www.yelp.ca/biz/shinji-toronto",
+      "rating": 4.9,
+      "review_count": 11,
+      "price": null,
+      "price_level": null,
+      "categories": [
+        {
+          "title": "Japanese",
+          "alias": "japanese"
+        },
+        {
+          "title": "Sushi Bars",
+          "alias": "sushi"
+        },
+        {
+          "title": "Cocktail Bars",
+          "alias": "cocktailbars"
+        }
+      ],
+      "neighborhoods": [
+        "Bay Street Corridor",
+        "Downtown Core"
+      ],
+      "address": "333 Bay Street",
+      "city": "Toronto",
+      "phone": null,
+      "timezone": "America/New_York",
+      "opening_hours": [
+        {
+          "day": "Monday",
+          "open": "11:00",
+          "close": "21:30"
+        },
+        {
+          "day": "Tuesday",
+          "open": "11:00",
+          "close": "21:30"
+        },
+        {
+          "day": "Wednesday",
+          "open": "11:00",
+          "close": "21:30"
+        },
+        {
+          "day": "Thursday",
+          "open": "11:00",
+          "close": "23:00"
+        },
+        {
+          "day": "Friday",
+          "open": "11:00",
+          "close": "23:00"
+        },
+        {
+          "day": "Saturday",
+          "open": "06:00",
+          "close": "23:00"
+        }
+      ],
+      "snippet": "This place is great. Good sushi and steaks are good. Service is friendly.",
+      "snippet_type": "review",
+      "highlights": [],
+      "tags": [],
+      "photos": [
+        "https://s3-media0.fl.yelpcdn.com/bphoto/exoxSfqxWJEjcqeAj0D2eg/ls.jpg"
+      ],
+      "alternate_names": [],
+      "is_service_area_business": false,
+      "is_yelp_guaranteed": false,
+      "has_verified_license": false
+    },
+    {
+      "position": 6,
+      "is_ad": false,
+      "id": "4JxFc9_0epj0YJPcJy3Xsg",
+      "alias": "roll-and-roll-by-jc-mart-toronto",
+      "name": "Roll & Roll by JC Mart",
+      "url": "https://www.yelp.ca/biz/roll-and-roll-by-jc-mart-toronto",
+      "rating": 4.3,
+      "review_count": 98,
+      "price": "$",
+      "price_level": 1,
+      "categories": [
+        {
+          "title": "Sushi Bars",
+          "alias": "sushi"
+        }
+      ],
+      "neighborhoods": [
+        "Entertainment District",
+        "Downtown Core",
+        "Waterfront Communities-The Island"
+      ],
+      "address": "136 Simcoe Street",
+      "city": "Toronto",
+      "phone": null,
+      "timezone": "America/New_York",
+      "opening_hours": [
+        {
+          "day": "Monday",
+          "open": "11:30",
+          "close": "22:00"
+        },
+        {
+          "day": "Tuesday",
+          "open": "11:30",
+          "close": "22:00"
+        },
+        {
+          "day": "Wednesday",
+          "open": "11:30",
+          "close": "22:00"
+        },
+        {
+          "day": "Thursday",
+          "open": "11:30",
+          "close": "22:00"
+        },
+        {
+          "day": "Friday",
+          "open": "11:30",
+          "close": "22:00"
+        },
+        {
+          "day": "Saturday",
+          "open": "12:00",
+          "close": "22:00"
+        },
+        {
+          "day": "Sunday",
+          "open": "12:00",
+          "close": "21:00"
+        }
+      ],
+      "snippet": "Fast service, fresh sushi, large pieces, friendly staff, and cheap. My lunch special (12 pieces-6...",
+      "snippet_type": "review",
+      "highlights": [],
+      "tags": [],
+      "photos": [
+        "https://s3-media0.fl.yelpcdn.com/bphoto/nB62yDq6gdon8VO2ny4ilA/ls.jpg"
+      ],
+      "alternate_names": [],
+      "is_service_area_business": false,
+      "is_yelp_guaranteed": false,
+      "has_verified_license": false
+    },
+    {
+      "position": 7,
+      "is_ad": false,
+      "id": "q9_gLvTNf11etVxbH7JY0Q",
+      "alias": "yasu-toronto-8",
+      "name": "Yasu",
+      "url": "https://www.yelp.ca/biz/yasu-toronto-8",
+      "rating": 4.5,
+      "review_count": 460,
+      "price": "$$$$",
+      "price_level": 4,
+      "categories": [
+        {
+          "title": "Japanese",
+          "alias": "japanese"
+        },
+        {
+          "title": "Sushi Bars",
+          "alias": "sushi"
+        }
+      ],
+      "neighborhoods": [],
+      "address": "81 Harbord Street",
+      "city": "Toronto",
+      "phone": null,
+      "timezone": "America/New_York",
+      "opening_hours": [
+        {
+          "day": "Monday",
+          "open": "18:00",
+          "close": "23:00"
+        },
+        {
+          "day": "Tuesday",
+          "open": "18:00",
+          "close": "23:00"
+        },
+        {
+          "day": "Wednesday",
+          "open": "18:00",
+          "close": "23:00"
+        },
+        {
+          "day": "Thursday",
+          "open": "18:00",
+          "close": "23:00"
+        },
+        {
+          "day": "Friday",
+          "open": "17:00",
+          "close": "23:30"
+        },
+        {
+          "day": "Saturday",
+          "open": "17:00",
+          "close": "23:30"
+        },
+        {
+          "day": "Sunday",
+          "open": "17:00",
+          "close": "23:30"
+        }
+      ],
+      "snippet": "Not just the fresh sushi, but the experience! Bring someone you love and share the experience.",
+      "snippet_type": "review",
+      "highlights": [],
+      "tags": [],
+      "photos": [
+        "https://s3-media0.fl.yelpcdn.com/bphoto/sHajzlR-0XdWYLrM07n3aQ/ls.jpg"
+      ],
+      "alternate_names": [],
+      "is_service_area_business": false,
+      "is_yelp_guaranteed": false,
+      "has_verified_license": false
+    },
+    {
+      "position": 8,
+      "is_ad": false,
+      "id": "PgxjXf7enBAyzjR9ftLZ2A",
+      "alias": "sushi-run-toronto",
+      "name": "Sushi Run",
+      "url": "https://www.yelp.ca/biz/sushi-run-toronto",
+      "rating": 4.3,
+      "review_count": 131,
+      "price": "$$",
+      "price_level": 2,
+      "categories": [
+        {
+          "title": "Sushi Bars",
+          "alias": "sushi"
+        },
+        {
+          "title": "Japanese",
+          "alias": "japanese"
+        }
+      ],
+      "neighborhoods": [
+        "Etobicoke"
+      ],
+      "address": "3351 Bloor Street W",
+      "city": "Toronto",
+      "phone": null,
+      "timezone": "America/New_York",
+      "opening_hours": [
+        {
+          "day": "Monday",
+          "open": "11:30",
+          "close": "22:00"
+        },
+        {
+          "day": "Tuesday",
+          "open": "11:30",
+          "close": "22:00"
+        },
+        {
+          "day": "Wednesday",
+          "open": "11:30",
+          "close": "22:00"
+        },
+        {
+          "day": "Thursday",
+          "open": "11:30",
+          "close": "22:00"
+        },
+        {
+          "day": "Friday",
+          "open": "11:30",
+          "close": "23:00"
+        },
+        {
+          "day": "Saturday",
+          "open": "12:00",
+          "close": "22:00"
+        }
+      ],
+      "snippet": "Amazing sushi rolls, great bento boxes, superb appetizers. The rice is pefectly cooked, the rolls...",
+      "snippet_type": "review",
+      "highlights": [],
+      "tags": [],
+      "photos": [
+        "https://s3-media0.fl.yelpcdn.com/bphoto/O-WhKDYmAx1t_HGbdaZ3pg/ls.jpg"
+      ],
+      "alternate_names": [],
+      "is_service_area_business": false,
+      "is_yelp_guaranteed": false,
+      "has_verified_license": false
+    },
+    {
+      "position": 9,
+      "is_ad": false,
+      "id": "cfe5BMTGgAOXnAbgZD69bw",
+      "alias": "j-san-sushi-bar-toronto",
+      "name": "J San Sushi Bar",
+      "url": "https://www.yelp.ca/biz/j-san-sushi-bar-toronto",
+      "rating": 4.4,
+      "review_count": 112,
+      "price": null,
+      "price_level": null,
+      "categories": [
+        {
+          "title": "Sushi Bars",
+          "alias": "sushi"
+        }
+      ],
+      "neighborhoods": [
+        "Old Town",
+        "Church-Yonge Corridor",
+        "Downtown Core"
+      ],
+      "address": "186 Jarvis Street",
+      "city": "Toronto",
+      "phone": null,
+      "timezone": "America/New_York",
+      "opening_hours": [
+        {
+          "day": "Monday",
+          "open": "11:00",
+          "close": "21:00"
+        },
+        {
+          "day": "Tuesday",
+          "open": "11:00",
+          "close": "21:00"
+        },
+        {
+          "day": "Wednesday",
+          "open": "11:00",
+          "close": "21:00"
+        },
+        {
+          "day": "Thursday",
+          "open": "11:00",
+          "close": "21:00"
+        },
+        {
+          "day": "Friday",
+          "open": "11:00",
+          "close": "21:00"
+        },
+        {
+          "day": "Saturday",
+          "open": "11:00",
+          "close": "21:00"
+        },
+        {
+          "day": "Sunday",
+          "open": "11:00",
+          "close": "21:00"
+        }
+      ],
+      "snippet": "Fantastic sushi spot! Very reasonably priced, fresh sushi and the presentation is great too.",
+      "snippet_type": "review",
+      "highlights": [],
+      "tags": [],
+      "photos": [
+        "https://s3-media0.fl.yelpcdn.com/bphoto/JT_3TvL5K_38vAZXuy_uMg/ls.jpg"
+      ],
+      "alternate_names": [],
+      "is_service_area_business": false,
+      "is_yelp_guaranteed": false,
+      "has_verified_license": false
+    },
+    {
+      "position": 10,
+      "is_ad": false,
+      "id": "fownqKPBuBngHFL5BSAkHA",
+      "alias": "sushi-yugen-toronto",
+      "name": "Sushi Yugen",
+      "url": "https://www.yelp.ca/biz/sushi-yugen-toronto",
+      "rating": 4.7,
+      "review_count": 41,
+      "price": null,
+      "price_level": null,
+      "categories": [
+        {
+          "title": "Sushi Bars",
+          "alias": "sushi"
+        },
+        {
+          "title": "Japanese",
+          "alias": "japanese"
+        },
+        {
+          "title": "Seafood",
+          "alias": "seafood"
+        }
+      ],
+      "neighborhoods": [
+        "Financial District",
+        "Downtown Core",
+        "Bay Street Corridor"
+      ],
+      "address": "150 York Street",
+      "city": "Toronto",
+      "phone": null,
+      "timezone": "America/New_York",
+      "opening_hours": [
+        {
+          "day": "Monday",
+          "open": "11:30",
+          "close": "15:00"
+        },
+        {
+          "day": "Monday",
+          "open": "17:30",
+          "close": "22:00"
+        },
+        {
+          "day": "Tuesday",
+          "open": "11:30",
+          "close": "15:00"
+        },
+        {
+          "day": "Tuesday",
+          "open": "17:30",
+          "close": "22:00"
+        },
+        {
+          "day": "Wednesday",
+          "open": "11:30",
+          "close": "15:00"
+        },
+        {
+          "day": "Wednesday",
+          "open": "17:30",
+          "close": "22:00"
+        },
+        {
+          "day": "Thursday",
+          "open": "11:30",
+          "close": "15:00"
+        },
+        {
+          "day": "Thursday",
+          "open": "17:15",
+          "close": "22:00"
+        },
+        {
+          "day": "Friday",
+          "open": "11:30",
+          "close": "15:00"
+        },
+        {
+          "day": "Friday",
+          "open": "17:30",
+          "close": "22:00"
+        },
+        {
+          "day": "Saturday",
+          "open": "11:30",
+          "close": "15:00"
+        },
+        {
+          "day": "Saturday",
+          "open": "17:30",
+          "close": "22:00"
+        }
+      ],
+      "snippet": "Had an amazing sushi omakase experience here. Everything was incredibly fresh, and the sushi chef...",
+      "snippet_type": "review",
+      "highlights": [],
+      "tags": [],
+      "photos": [
+        "https://s3-media0.fl.yelpcdn.com/bphoto/JtJeGvGWJ3BHvSLA6L0bWQ/ls.jpg"
+      ],
+      "alternate_names": [],
+      "is_service_area_business": false,
+      "is_yelp_guaranteed": false,
+      "has_verified_license": false
+    }
+  ],
+  "source_url": "https://www.yelp.ca/search?find_desc=sushi&find_loc=Toronto%2C+ON",
+  "total_pages": 11,
+  "total_results": 240
+}

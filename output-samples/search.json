@@ -1,0 +1,1809 @@
+{
+  "ads": [
+    {
+      "position": 1,
+      "is_ad": true,
+      "id": "yPxYIAJXOJJtpD1YT5fSIA",
+      "alias": "north-beach-pizza-san-francisco-4",
+      "name": "North Beach Pizza",
+      "url": "https://www.yelp.com/biz/north-beach-pizza-san-francisco-4",
+      "rating": 3,
+      "review_count": 339,
+      "price": "$",
+      "price_level": 1,
+      "categories": [
+        {
+          "title": "Pizza",
+          "alias": "pizza"
+        },
+        {
+          "title": "Italian",
+          "alias": "italian"
+        },
+        {
+          "title": "Sandwiches",
+          "alias": "sandwiches"
+        }
+      ],
+      "neighborhoods": [
+        "Cole Valley"
+      ],
+      "address": "800 Stanyan St",
+      "city": "San Francisco",
+      "phone": "(415) 751-2300",
+      "timezone": "America/Los_Angeles",
+      "opening_hours": [
+        {
+          "day": "Monday",
+          "open": "10:00",
+          "close": "22:00"
+        },
+        {
+          "day": "Tuesday",
+          "open": "10:00",
+          "close": "22:00"
+        },
+        {
+          "day": "Wednesday",
+          "open": "10:00",
+          "close": "22:00"
+        },
+        {
+          "day": "Friday",
+          "open": "12:00",
+          "close": "23:00"
+        },
+        {
+          "day": "Saturday",
+          "open": "10:00",
+          "close": "23:00"
+        },
+        {
+          "day": "Sunday",
+          "open": "10:00",
+          "close": "22:00"
+        }
+      ],
+      "snippet": "This is my favorite palace to get food for lunch. I always ordered the pepperoni pizza. Amazing pizza with delicious cheese and yummy. Great crust.…",
+      "snippet_type": "review",
+      "highlights": [
+        "Locally owned & operated",
+        "43 years in business"
+      ],
+      "tags": [],
+      "photos": [
+        "https://s3-media0.fl.yelpcdn.com/bphoto/avN1Mu66_b4kqV-hr-lUow/ls.jpg"
+      ],
+      "alternate_names": [],
+      "is_service_area_business": false,
+      "is_yelp_guaranteed": false,
+      "has_verified_license": false,
+      "ad_placement": "vertical_0"
+    },
+    {
+      "position": 2,
+      "is_ad": true,
+      "id": "fES8K9oZuw2o_eBLYQb2PA",
+      "alias": "curry-pizza-house-san-francisco-san-francisco-2",
+      "name": "Curry Pizza House San Francisco",
+      "url": "https://www.yelp.com/biz/curry-pizza-house-san-francisco-san-francisco-2",
+      "rating": 4.8,
+      "review_count": 16,
+      "price": null,
+      "price_level": null,
+      "categories": [
+        {
+          "title": "Pizza",
+          "alias": "pizza"
+        },
+        {
+          "title": "Chicken Wings",
+          "alias": "chicken_wings"
+        },
+        {
+          "title": "Sports Bars",
+          "alias": "sportsbars"
+        }
+      ],
+      "neighborhoods": [
+        "Parkmerced"
+      ],
+      "address": "2 Varela Ave",
+      "city": "San Francisco",
+      "phone": "(415) 942-0777",
+      "timezone": "America/Los_Angeles",
+      "opening_hours": [
+        {
+          "day": "Monday",
+          "open": "10:00",
+          "close": "00:00"
+        },
+        {
+          "day": "Tuesday",
+          "open": "10:00",
+          "close": "00:00"
+        },
+        {
+          "day": "Wednesday",
+          "open": "10:00",
+          "close": "00:00"
+        },
+        {
+          "day": "Thursday",
+          "open": "10:00",
+          "close": "00:00"
+        },
+        {
+          "day": "Friday",
+          "open": "10:00",
+          "close": "00:00"
+        },
+        {
+          "day": "Saturday",
+          "open": "10:00",
+          "close": "00:00"
+        },
+        {
+          "day": "Sunday",
+          "open": "10:00",
+          "close": "00:00"
+        }
+      ],
+      "snippet": "The pizza dough are fresh, perfectly baked and not so much heavy on the stomach. Pizza is perfectly spiced, not over powering. The protein is…",
+      "snippet_type": "review",
+      "highlights": [
+        "Halal",
+        "Gluten-free friendly"
+      ],
+      "tags": [],
+      "photos": [
+        "https://s3-media0.fl.yelpcdn.com/bphoto/jxk4buLooZhvpW134y9mUw/ls.jpg"
+      ],
+      "alternate_names": [],
+      "is_service_area_business": false,
+      "is_yelp_guaranteed": false,
+      "has_verified_license": false,
+      "ad_placement": "vertical_0"
+    },
+    {
+      "position": 3,
+      "is_ad": true,
+      "id": "e5a-OMt-3yIbQIsfkvJpEg",
+      "alias": "curry-pizza-house-south-san-francisco-2",
+      "name": "Curry Pizza House South San Francisco",
+      "url": "https://www.yelp.com/biz/curry-pizza-house-south-san-francisco-2",
+      "rating": 4.4,
+      "review_count": 122,
+      "price": "$$",
+      "price_level": 2,
+      "categories": [
+        {
+          "title": "Chicken Wings",
+          "alias": "chicken_wings"
+        },
+        {
+          "title": "Pizza",
+          "alias": "pizza"
+        },
+        {
+          "title": "Italian",
+          "alias": "italian"
+        }
+      ],
+      "neighborhoods": [],
+      "address": "415 Grand Ave",
+      "city": "South San Francisco",
+      "phone": "(650) 442-3163",
+      "timezone": "America/Los_Angeles",
+      "opening_hours": [
+        {
+          "day": "Monday",
+          "open": "10:00",
+          "close": "22:00"
+        },
+        {
+          "day": "Tuesday",
+          "open": "10:00",
+          "close": "22:00"
+        },
+        {
+          "day": "Wednesday",
+          "open": "10:00",
+          "close": "22:00"
+        },
+        {
+          "day": "Thursday",
+          "open": "10:00",
+          "close": "22:00"
+        },
+        {
+          "day": "Friday",
+          "open": "10:00",
+          "close": "23:00"
+        },
+        {
+          "day": "Saturday",
+          "open": "10:00",
+          "close": "23:00"
+        },
+        {
+          "day": "Sunday",
+          "open": "10:00",
+          "close": "22:00"
+        }
+      ],
+      "snippet": "The pizza was yummy and messy--it was full of well-grilled and flavored chicken (a lot of chicken! They did not scrimp on chicken!) The garlic sauce…",
+      "snippet_type": "review",
+      "highlights": [
+        "Discounts available",
+        "Free WiFi"
+      ],
+      "tags": [],
+      "photos": [
+        "https://s3-media0.fl.yelpcdn.com/bphoto/rreOvdiWUKN-mhoVLJ75vA/ls.jpg"
+      ],
+      "alternate_names": [],
+      "is_service_area_business": false,
+      "is_yelp_guaranteed": false,
+      "has_verified_license": false,
+      "ad_placement": "vertical_0"
+    }
+  ],
+  "did_you_mean": null,
+  "fetched_at": "2026-12-01T20:59:48Z",
+  "fetched_utc": 1796158788.14,
+  "filters": {
+    "category": {
+      "title": "Category",
+      "type": "button",
+      "options": [
+        {
+          "value": "pizza",
+          "text": "Pizza",
+          "selected": false
+        },
+        {
+          "value": "italian",
+          "text": "Italian",
+          "selected": false
+        },
+        {
+          "value": "pastashops",
+          "text": "Pasta Shops",
+          "selected": false
+        },
+        {
+          "value": "chicken_wings",
+          "text": "Chicken Wings",
+          "selected": false
+        },
+        {
+          "value": "salad",
+          "text": "Salad",
+          "selected": false
+        },
+        {
+          "value": "restaurants",
+          "text": "Restaurants",
+          "selected": false
+        },
+        {
+          "value": "gluten_free",
+          "text": "Gluten-Free",
+          "selected": false
+        },
+        {
+          "value": "fooddeliveryservices",
+          "text": "Food Delivery Services",
+          "selected": false
+        },
+        {
+          "value": "beerbar",
+          "text": "Beer Bar",
+          "selected": false
+        },
+        {
+          "value": "sandwiches",
+          "text": "Sandwiches",
+          "selected": false
+        },
+        {
+          "value": "gelato",
+          "text": "Gelato",
+          "selected": false
+        },
+        {
+          "value": "brewpubs",
+          "text": "Brewpubs",
+          "selected": false
+        },
+        {
+          "value": "cheesesteaks",
+          "text": "Cheesesteaks",
+          "selected": false
+        },
+        {
+          "value": "wraps",
+          "text": "Wraps",
+          "selected": false
+        },
+        {
+          "value": "breweries",
+          "text": "Breweries",
+          "selected": false
+        },
+        {
+          "value": "beergardens",
+          "text": "Beer Gardens",
+          "selected": false
+        },
+        {
+          "value": "sportsbars",
+          "text": "Sports Bars",
+          "selected": false
+        },
+        {
+          "value": "wine_bars",
+          "text": "Wine Bars",
+          "selected": false
+        },
+        {
+          "value": "pubs",
+          "text": "Pubs",
+          "selected": false
+        },
+        {
+          "value": "burgers",
+          "text": "Burgers",
+          "selected": false
+        },
+        {
+          "value": "foodtrucks",
+          "text": "Food Trucks",
+          "selected": false
+        },
+        {
+          "value": "delis",
+          "text": "Delis",
+          "selected": false
+        },
+        {
+          "value": "beer_and_wine",
+          "text": "Beer, Wine & Spirits",
+          "selected": false
+        },
+        {
+          "value": "greek",
+          "text": "Greek",
+          "selected": false
+        },
+        {
+          "value": "catering",
+          "text": "Caterers",
+          "selected": false
+        },
+        {
+          "value": "hotdogs",
+          "text": "Fast Food",
+          "selected": false
+        },
+        {
+          "value": "gastropubs",
+          "text": "Gastropubs",
+          "selected": false
+        },
+        {
+          "value": "bars",
+          "text": "Bars",
+          "selected": false
+        },
+        {
+          "value": "gourmet",
+          "text": "Specialty Food",
+          "selected": false
+        },
+        {
+          "value": "desserts",
+          "text": "Desserts",
+          "selected": false
+        },
+        {
+          "value": "nightlife",
+          "text": "Nightlife",
+          "selected": false
+        },
+        {
+          "value": "empanadas",
+          "text": "Empanadas",
+          "selected": false
+        },
+        {
+          "value": "foodstands",
+          "text": "Food Stands",
+          "selected": false
+        },
+        {
+          "value": "tradamerican",
+          "text": "American",
+          "selected": false
+        },
+        {
+          "value": "irish_pubs",
+          "text": "Irish Pub",
+          "selected": false
+        },
+        {
+          "value": "streetvendors",
+          "text": "Street Vendors",
+          "selected": false
+        },
+        {
+          "value": "food",
+          "text": "Food",
+          "selected": false
+        },
+        {
+          "value": "argentine",
+          "text": "Argentine",
+          "selected": false
+        }
+      ]
+    },
+    "diet": {
+      "title": "Dietary Restrictions",
+      "type": "button",
+      "options": [
+        {
+          "value": "halal",
+          "text": "Halal",
+          "selected": false
+        },
+        {
+          "value": "vegan",
+          "text": "Vegan",
+          "selected": false
+        },
+        {
+          "value": "vegetarian",
+          "text": "Vegetarian",
+          "selected": false
+        }
+      ]
+    },
+    "features": {
+      "title": "Features",
+      "type": "checkbox",
+      "options": [
+        {
+          "value": "OutdoorSeating",
+          "text": "Outdoor Seating",
+          "selected": false
+        },
+        {
+          "value": "GoodForMeal.lunch",
+          "text": "Good for Lunch",
+          "selected": false
+        },
+        {
+          "value": "GoodForKids",
+          "text": "Good for Kids",
+          "selected": false
+        },
+        {
+          "value": "RestaurantsGoodForGroups",
+          "text": "Good for Groups",
+          "selected": false
+        },
+        {
+          "value": "DogsAllowed",
+          "text": "Dogs Allowed",
+          "selected": false
+        },
+        {
+          "value": "Alcohol.full_bar",
+          "text": "Full Bar",
+          "selected": false
+        },
+        {
+          "value": "GoodForMeal.brunch",
+          "text": "Good for Brunch",
+          "selected": false
+        },
+        {
+          "value": "RestaurantsReservations",
+          "text": "Takes Reservations",
+          "selected": false
+        },
+        {
+          "value": "open_time",
+          "text": "Open At",
+          "selected": false
+        },
+        {
+          "value": "GoodForMeal.breakfast",
+          "text": "Good for Breakfast",
+          "selected": false
+        },
+        {
+          "value": "BusinessAcceptsApplePay",
+          "text": "Accepts Apple Pay",
+          "selected": false
+        },
+        {
+          "value": "BusinessAcceptsBitcoin",
+          "text": "Accepts Cryptocurrency",
+          "selected": false
+        },
+        {
+          "value": "BusinessAcceptsCreditCards",
+          "text": "Accepts Credit Cards",
+          "selected": false
+        },
+        {
+          "value": "BusinessOpenToAll",
+          "text": "Open to All",
+          "selected": false
+        },
+        {
+          "value": "ByAppointmentOnly",
+          "text": "By Appointment Only",
+          "selected": false
+        },
+        {
+          "value": "CoatCheck",
+          "text": "Coat Check",
+          "selected": false
+        },
+        {
+          "value": "FlowerDelivery",
+          "text": "Flower Delivery",
+          "selected": false
+        },
+        {
+          "value": "GenderNeutralRestrooms",
+          "text": "Gender Neutral Restrooms",
+          "selected": false
+        },
+        {
+          "value": "HasTV",
+          "text": "Has TV",
+          "selected": false
+        },
+        {
+          "value": "hottest_new_opening",
+          "text": "Hot and New",
+          "selected": false
+        },
+        {
+          "value": "LikedByForties",
+          "text": "Liked by 40-Somethings",
+          "selected": false
+        },
+        {
+          "value": "LikedByThirties",
+          "text": "Liked by 30-Somethings",
+          "selected": false
+        },
+        {
+          "value": "LikedByTwenties",
+          "text": "Liked by 20-Somethings",
+          "selected": false
+        },
+        {
+          "value": "LikedByVegetarians",
+          "text": "Liked by Vegetarians",
+          "selected": false
+        },
+        {
+          "value": "offers_booking_task",
+          "text": "Service Booking Enabled",
+          "selected": false
+        },
+        {
+          "value": "OffersMilitaryDiscount",
+          "text": "Offers Military Discount",
+          "selected": false
+        },
+        {
+          "value": "OnlineMessageThisBusiness",
+          "text": "Request a Quote",
+          "selected": false
+        },
+        {
+          "value": "Open24Hours",
+          "text": "Open 24 Hours",
+          "selected": false
+        },
+        {
+          "value": "CheapDelivery",
+          "text": "Low Delivery Fee",
+          "selected": false
+        },
+        {
+          "value": "FastDelivery",
+          "text": "Fast Delivery",
+          "selected": false
+        },
+        {
+          "value": "FreeDelivery",
+          "text": "Free Delivery",
+          "selected": false
+        },
+        {
+          "value": "PlatformOnlineBooking",
+          "text": "Online Booking",
+          "selected": false
+        },
+        {
+          "value": "PlatformPreviouslyOrdered",
+          "text": "Order Again",
+          "selected": false
+        },
+        {
+          "value": "PlatformSpaBooking",
+          "text": "Accepts Online Appointments",
+          "selected": false
+        },
+        {
+          "value": "RestaurantsTableService",
+          "text": "Waiter Service",
+          "selected": false
+        },
+        {
+          "value": "WheelchairAccessible",
+          "text": "Wheelchair Accessible",
+          "selected": false
+        },
+        {
+          "value": "Alcohol.beer_and_wine",
+          "text": "Beer & Wine Only",
+          "selected": false
+        },
+        {
+          "value": "HappyHour",
+          "text": "Good For Happy Hour",
+          "selected": false
+        },
+        {
+          "value": "GoodForMeal.dessert",
+          "text": "Good for Dessert",
+          "selected": false
+        },
+        {
+          "value": "GoodForMeal.latenight",
+          "text": "Good for Late Night",
+          "selected": false
+        },
+        {
+          "value": "Music.dj",
+          "text": "Music: DJ",
+          "selected": false
+        },
+        {
+          "value": "Music.jukebox",
+          "text": "Music: Jukebox",
+          "selected": false
+        },
+        {
+          "value": "Music.karaoke",
+          "text": "Music: Karaoke",
+          "selected": false
+        },
+        {
+          "value": "Music.live",
+          "text": "Music: Live",
+          "selected": false
+        },
+        {
+          "value": "BusinessParking.street",
+          "text": "Street Parking",
+          "selected": false
+        },
+        {
+          "value": "BusinessParking.garage",
+          "text": "Garage Parking",
+          "selected": false
+        },
+        {
+          "value": "BusinessParking.valet",
+          "text": "Valet Parking",
+          "selected": false
+        },
+        {
+          "value": "BusinessParking.lot",
+          "text": "Private Lot Parking",
+          "selected": false
+        },
+        {
+          "value": "BusinessParking.validated",
+          "text": "Validated Parking",
+          "selected": false
+        },
+        {
+          "value": "Smoking.no",
+          "text": "Smoking: No",
+          "selected": false
+        },
+        {
+          "value": "Smoking.outdoor",
+          "text": "Smoking: Outdoor Area / Patio Only",
+          "selected": false
+        },
+        {
+          "value": "Smoking.yes",
+          "text": "Smoking: Yes",
+          "selected": false
+        },
+        {
+          "value": "WiFi.free",
+          "text": "Free Wi-Fi",
+          "selected": false
+        },
+        {
+          "value": "WiFi.paid",
+          "text": "Paid Wi-Fi",
+          "selected": false
+        }
+      ]
+    },
+    "price": {
+      "title": "Price",
+      "type": "groupedFilterToggle",
+      "options": [
+        {
+          "value": "RestaurantsPriceRange2.1",
+          "text": "$",
+          "selected": false
+        },
+        {
+          "value": "RestaurantsPriceRange2.2",
+          "text": "$$",
+          "selected": false
+        },
+        {
+          "value": "RestaurantsPriceRange2.3",
+          "text": "$$$",
+          "selected": false
+        },
+        {
+          "value": "RestaurantsPriceRange2.4",
+          "text": "$$$$",
+          "selected": false
+        }
+      ]
+    },
+    "sort": {
+      "title": "Sort:",
+      "type": "radio",
+      "options": [
+        {
+          "value": "recommended",
+          "text": "Recommended",
+          "selected": true
+        },
+        {
+          "value": "rating",
+          "text": "Highest Rated",
+          "selected": false
+        },
+        {
+          "value": "review_count",
+          "text": "Most Reviewed",
+          "selected": false
+        }
+      ]
+    },
+    "suggested": {
+      "title": "Suggested",
+      "type": "checkbox",
+      "options": [
+        {
+          "value": "open_now",
+          "text": "Open Now",
+          "selected": false
+        },
+        {
+          "value": "OnlineReservations",
+          "text": "Reservations",
+          "selected": false
+        },
+        {
+          "value": "OnlineWaitlistReservation",
+          "text": "Offers Online Waitlist",
+          "selected": false
+        },
+        {
+          "value": "RestaurantsDelivery",
+          "text": "Offers Delivery",
+          "selected": false
+        },
+        {
+          "value": "RestaurantsTakeOut",
+          "text": "Offers Takeout",
+          "selected": false
+        },
+        {
+          "value": "GoodForMeal.dinner",
+          "text": "Good for Dinner",
+          "selected": false
+        }
+      ]
+    }
+  },
+  "has_next_page": true,
+  "location": "San Francisco, CA",
+  "location_resolved": {
+    "city": "San Francisco",
+    "state": "CA",
+    "country": "US",
+    "latitude": 37.760899,
+    "longitude": -122.436447
+  },
+  "market": "us",
+  "next_page": 2,
+  "page": 1,
+  "page_size": 10,
+  "query": "pizza",
+  "query_matched": true,
+  "related_searches": [
+    {
+      "name": "Gluten Free Pizza in San Francisco, California",
+      "url": "https://www.yelp.com/search?find_desc=Gluten+Free+Pizza&find_loc=San+Francisco%2C+CA"
+    },
+    {
+      "name": "Pizza by the Slice in San Francisco, California",
+      "url": "https://www.yelp.com/search?find_desc=Pizza+by+the+Slice&find_loc=San+Francisco%2C+CA"
+    },
+    {
+      "name": "Pizza Delivery in San Francisco, California",
+      "url": "https://www.yelp.com/search?find_desc=Pizza+Delivery&find_loc=San+Francisco%2C+CA"
+    },
+    {
+      "name": "Deep Dish Pizza in San Francisco, California",
+      "url": "https://www.yelp.com/search?find_desc=Deep+Dish+Pizza&find_loc=San+Francisco%2C+CA"
+    },
+    {
+      "name": "Wood Fired Pizza in San Francisco, California",
+      "url": "https://www.yelp.com/search?find_desc=Wood+Fired+Pizza&find_loc=San+Francisco%2C+CA"
+    },
+    {
+      "name": "Brunch in San Francisco, California",
+      "url": "https://www.yelp.com/search?find_desc=Brunch&find_loc=San+Francisco%2C+CA"
+    },
+    {
+      "name": "Salad in San Francisco, California",
+      "url": "https://www.yelp.com/search?find_desc=Salad&find_loc=San+Francisco%2C+CA"
+    },
+    {
+      "name": "Sandwiches in San Francisco, California",
+      "url": "https://www.yelp.com/search?find_desc=Sandwiches&find_loc=San+Francisco%2C+CA"
+    },
+    {
+      "name": "Sushi in San Francisco, California",
+      "url": "https://www.yelp.com/search?find_desc=Sushi&find_loc=San+Francisco%2C+CA"
+    },
+    {
+      "name": "BBQ Restaurants in San Francisco, California",
+      "url": "https://www.yelp.com/search?find_desc=BBQ+Restaurants&find_loc=San+Francisco%2C+CA"
+    },
+    {
+      "name": "Ice Cream in San Francisco, California",
+      "url": "https://www.yelp.com/search?find_desc=Ice+Cream&find_loc=San+Francisco%2C+CA"
+    },
+    {
+      "name": "Italian in San Francisco, California",
+      "url": "https://www.yelp.com/search?find_desc=Italian&find_loc=San+Francisco%2C+CA"
+    },
+    {
+      "name": "Vegetarian Food in San Francisco, California",
+      "url": "https://www.yelp.com/search?find_desc=Vegetarian+Food&find_loc=San+Francisco%2C+CA"
+    },
+    {
+      "name": "Soup in San Francisco, California",
+      "url": "https://www.yelp.com/search?find_desc=Soup&find_loc=San+Francisco%2C+CA"
+    },
+    {
+      "name": "Gluten Free Restaurants in San Francisco, California",
+      "url": "https://www.yelp.com/search?find_desc=Gluten+Free+Restaurants&find_loc=San+Francisco%2C+CA"
+    },
+    {
+      "name": "American Food in San Francisco, California",
+      "url": "https://www.yelp.com/search?find_desc=American+Food&find_loc=San+Francisco%2C+CA"
+    },
+    {
+      "name": "Hamburger in San Francisco, California",
+      "url": "https://www.yelp.com/search?find_desc=Hamburger&find_loc=San+Francisco%2C+CA"
+    },
+    {
+      "name": "Bar and Grill in San Francisco, California",
+      "url": "https://www.yelp.com/search?find_desc=Bar+and+Grill&find_loc=San+Francisco%2C+CA"
+    },
+    {
+      "name": "Chicken Wings in San Francisco, California",
+      "url": "https://www.yelp.com/search?find_desc=Chicken+Wings&find_loc=San+Francisco%2C+CA"
+    },
+    {
+      "name": "Breweries in San Francisco, California",
+      "url": "https://www.yelp.com/search?find_desc=Breweries&find_loc=San+Francisco%2C+CA"
+    },
+    {
+      "name": "Fish & Chips in San Francisco, California",
+      "url": "https://www.yelp.com/search?find_desc=Fish+%26+Chips&find_loc=San+Francisco%2C+CA"
+    },
+    {
+      "name": "Steakhouses in San Francisco, California",
+      "url": "https://www.yelp.com/search?find_desc=Steakhouses&find_loc=San+Francisco%2C+CA"
+    },
+    {
+      "name": "Seafood in San Francisco, California",
+      "url": "https://www.yelp.com/search?find_desc=Seafood&find_loc=San+Francisco%2C+CA"
+    },
+    {
+      "name": "Hot Dogs in San Francisco, California",
+      "url": "https://www.yelp.com/search?find_desc=Hot+Dogs&find_loc=San+Francisco%2C+CA"
+    },
+    {
+      "name": "Asian Food in San Francisco, California",
+      "url": "https://www.yelp.com/search?find_desc=Asian+Food&find_loc=San+Francisco%2C+CA"
+    },
+    {
+      "name": "Pasta in San Francisco, California",
+      "url": "https://www.yelp.com/search?find_desc=Pasta&find_loc=San+Francisco%2C+CA"
+    },
+    {
+      "name": "Indian Food in San Francisco, California",
+      "url": "https://www.yelp.com/search?find_desc=Indian+Food&find_loc=San+Francisco%2C+CA"
+    },
+    {
+      "name": "Cheesesteaks in San Francisco, California",
+      "url": "https://www.yelp.com/search?find_desc=Cheesesteaks&find_loc=San+Francisco%2C+CA"
+    },
+    {
+      "name": "Hawaiian Food in San Francisco, California",
+      "url": "https://www.yelp.com/search?find_desc=Hawaiian+Food&find_loc=San+Francisco%2C+CA"
+    },
+    {
+      "name": "Bagels in San Francisco, California",
+      "url": "https://www.yelp.com/search?find_desc=Bagels&find_loc=San+Francisco%2C+CA"
+    },
+    {
+      "name": "Mediterranean Food in San Francisco, California",
+      "url": "https://www.yelp.com/search?find_desc=Mediterranean+Food&find_loc=San+Francisco%2C+CA"
+    },
+    {
+      "name": "Banh Mi in San Francisco, California",
+      "url": "https://www.yelp.com/search?find_desc=Banh+Mi&find_loc=San+Francisco%2C+CA"
+    },
+    {
+      "name": "Cocktails in San Francisco, California",
+      "url": "https://www.yelp.com/search?find_desc=Cocktails&find_loc=San+Francisco%2C+CA"
+    },
+    {
+      "name": "Korean Fried Chicken in San Francisco, California",
+      "url": "https://www.yelp.com/search?find_desc=Korean+Fried+Chicken&find_loc=San+Francisco%2C+CA"
+    },
+    {
+      "name": "Romantic Restaurant in San Francisco, California",
+      "url": "https://www.yelp.com/search?find_desc=Romantic+Restaurant&find_loc=San+Francisco%2C+CA"
+    },
+    {
+      "name": "Cupcakes in San Francisco, California",
+      "url": "https://www.yelp.com/search?find_desc=Cupcakes&find_loc=San+Francisco%2C+CA"
+    },
+    {
+      "name": "Vegan Restaurants in San Francisco, California",
+      "url": "https://www.yelp.com/search?find_desc=Vegan+Restaurants&find_loc=San+Francisco%2C+CA"
+    },
+    {
+      "name": "Burrito in San Francisco, California",
+      "url": "https://www.yelp.com/search?find_desc=Burrito&find_loc=San+Francisco%2C+CA"
+    },
+    {
+      "name": "Outdoor Dining in San Francisco, California",
+      "url": "https://www.yelp.com/search?find_desc=Outdoor+Dining&find_loc=San+Francisco%2C+CA"
+    },
+    {
+      "name": "Gelato in San Francisco, California",
+      "url": "https://www.yelp.com/search?find_desc=Gelato&find_loc=San+Francisco%2C+CA"
+    },
+    {
+      "name": "Fast Food in San Francisco, California",
+      "url": "https://www.yelp.com/search?find_desc=Fast+Food&find_loc=San+Francisco%2C+CA"
+    },
+    {
+      "name": "Churros in San Francisco, California",
+      "url": "https://www.yelp.com/search?find_desc=Churros&find_loc=San+Francisco%2C+CA"
+    },
+    {
+      "name": "Korean Food in San Francisco, California",
+      "url": "https://www.yelp.com/search?find_desc=Korean+Food&find_loc=San+Francisco%2C+CA"
+    },
+    {
+      "name": "Donuts in San Francisco, California",
+      "url": "https://www.yelp.com/search?find_desc=Donuts&find_loc=San+Francisco%2C+CA"
+    },
+    {
+      "name": "Fish Tacos in San Francisco, California",
+      "url": "https://www.yelp.com/search?find_desc=Fish+Tacos&find_loc=San+Francisco%2C+CA"
+    },
+    {
+      "name": "Oysters in San Francisco, California",
+      "url": "https://www.yelp.com/search?find_desc=Oysters&find_loc=San+Francisco%2C+CA"
+    },
+    {
+      "name": "Filipino Food in San Francisco, California",
+      "url": "https://www.yelp.com/search?find_desc=Filipino+Food&find_loc=San+Francisco%2C+CA"
+    },
+    {
+      "name": "Poke in San Francisco, California",
+      "url": "https://www.yelp.com/search?find_desc=Poke&find_loc=San+Francisco%2C+CA"
+    },
+    {
+      "name": "Clam Chowder in San Francisco, California",
+      "url": "https://www.yelp.com/search?find_desc=Clam+Chowder&find_loc=San+Francisco%2C+CA"
+    },
+    {
+      "name": "Sunday Brunch in San Francisco, California",
+      "url": "https://www.yelp.com/search?find_desc=Sunday+Brunch&find_loc=San+Francisco%2C+CA"
+    }
+  ],
+  "results": [
+    {
+      "position": 1,
+      "is_ad": false,
+      "id": "mSMZJj2pFvttWLpcDmgrEA",
+      "alias": "tonys-pizza-napoletana-san-francisco",
+      "name": "Tony's Pizza Napoletana",
+      "url": "https://www.yelp.com/biz/tonys-pizza-napoletana-san-francisco",
+      "rating": 4.2,
+      "review_count": 9107,
+      "price": "$$$",
+      "price_level": 3,
+      "categories": [
+        {
+          "title": "Pizza",
+          "alias": "pizza"
+        },
+        {
+          "title": "Italian",
+          "alias": "italian"
+        },
+        {
+          "title": "Cocktail Bars",
+          "alias": null
+        }
+      ],
+      "neighborhoods": [
+        "North Beach/Telegraph Hill"
+      ],
+      "address": "1570 Stockton St",
+      "city": "San Francisco",
+      "phone": null,
+      "timezone": "America/Los_Angeles",
+      "opening_hours": [
+        {
+          "day": "Monday",
+          "open": "12:00",
+          "close": "22:00"
+        },
+        {
+          "day": "Tuesday",
+          "open": "12:00",
+          "close": "22:00"
+        },
+        {
+          "day": "Wednesday",
+          "open": "12:00",
+          "close": "22:00"
+        },
+        {
+          "day": "Thursday",
+          "open": "12:00",
+          "close": "22:00"
+        },
+        {
+          "day": "Friday",
+          "open": "12:00",
+          "close": "23:00"
+        },
+        {
+          "day": "Saturday",
+          "open": "12:00",
+          "close": "23:00"
+        },
+        {
+          "day": "Sunday",
+          "open": "12:00",
+          "close": "23:00"
+        }
+      ],
+      "snippet": "Perfect for grabbing a slice to-go, finding a bench across the street, and enjoying delicious pizza...",
+      "snippet_type": "review",
+      "highlights": [],
+      "tags": [
+        "Live wait time: 0 mins"
+      ],
+      "photos": [
+        "https://s3-media0.fl.yelpcdn.com/bphoto/ptCPOJoqVokZW7GmQ5F4NQ/ls.jpg"
+      ],
+      "alternate_names": [],
+      "is_service_area_business": false,
+      "is_yelp_guaranteed": false,
+      "has_verified_license": false
+    },
+    {
+      "position": 2,
+      "is_ad": false,
+      "id": "xgk-DJbS4SsKWzPCIO0lgQ",
+      "alias": "pie-punks-san-francisco",
+      "name": "Pie Punks",
+      "url": "https://www.yelp.com/biz/pie-punks-san-francisco",
+      "rating": 4.4,
+      "review_count": 327,
+      "price": "$$",
+      "price_level": 2,
+      "categories": [
+        {
+          "title": "Pizza",
+          "alias": "pizza"
+        },
+        {
+          "title": "Cocktail Bars",
+          "alias": null
+        }
+      ],
+      "neighborhoods": [
+        "Financial District",
+        "SoMa"
+      ],
+      "address": "145 2nd St",
+      "city": "San Francisco",
+      "phone": null,
+      "timezone": "America/Los_Angeles",
+      "opening_hours": [
+        {
+          "day": "Monday",
+          "open": "11:00",
+          "close": "22:00"
+        },
+        {
+          "day": "Tuesday",
+          "open": "11:00",
+          "close": "22:00"
+        },
+        {
+          "day": "Wednesday",
+          "open": "11:00",
+          "close": "23:00"
+        },
+        {
+          "day": "Thursday",
+          "open": "11:00",
+          "close": "23:00"
+        },
+        {
+          "day": "Friday",
+          "open": "11:00",
+          "close": "23:00"
+        },
+        {
+          "day": "Saturday",
+          "open": "15:00",
+          "close": "23:00"
+        }
+      ],
+      "snippet": "Food, service, music    This place always has delicious pizza and food and outstanding service.",
+      "snippet_type": "review",
+      "highlights": [],
+      "tags": [],
+      "photos": [
+        "https://s3-media0.fl.yelpcdn.com/bphoto/jf05XBYF7J3g-0Bf07XkGQ/ls.jpg"
+      ],
+      "alternate_names": [],
+      "is_service_area_business": false,
+      "is_yelp_guaranteed": false,
+      "has_verified_license": false
+    },
+    {
+      "position": 3,
+      "is_ad": false,
+      "id": "074WalqFJbISNhaOsuuhxg",
+      "alias": "golden-boy-pizza-san-francisco-5",
+      "name": "Golden Boy Pizza",
+      "url": "https://www.yelp.com/biz/golden-boy-pizza-san-francisco-5",
+      "rating": 4.3,
+      "review_count": 312,
+      "price": "$",
+      "price_level": 1,
+      "categories": [
+        {
+          "title": "Pizza",
+          "alias": "pizza"
+        }
+      ],
+      "neighborhoods": [
+        "Parkside"
+      ],
+      "address": "1447 Taraval St",
+      "city": "San Francisco",
+      "phone": null,
+      "timezone": "America/Los_Angeles",
+      "opening_hours": [
+        {
+          "day": "Monday",
+          "open": "11:30",
+          "close": "20:30"
+        },
+        {
+          "day": "Tuesday",
+          "open": "11:30",
+          "close": "20:30"
+        },
+        {
+          "day": "Wednesday",
+          "open": "11:30",
+          "close": "20:30"
+        },
+        {
+          "day": "Thursday",
+          "open": "11:30",
+          "close": "20:30"
+        },
+        {
+          "day": "Friday",
+          "open": "11:30",
+          "close": "21:00"
+        },
+        {
+          "day": "Saturday",
+          "open": "11:30",
+          "close": "21:00"
+        },
+        {
+          "day": "Sunday",
+          "open": "11:30",
+          "close": "20:30"
+        }
+      ],
+      "snippet": "Golden Boy Pizza is a great spot for anyone craving delicious pizza with a classic San Francisco...",
+      "snippet_type": "review",
+      "highlights": [],
+      "tags": [],
+      "photos": [
+        "https://s3-media0.fl.yelpcdn.com/bphoto/AIHgzb-LDw8YdWdlUidPpw/ls.jpg"
+      ],
+      "alternate_names": [],
+      "is_service_area_business": false,
+      "is_yelp_guaranteed": false,
+      "has_verified_license": false
+    },
+    {
+      "position": 4,
+      "is_ad": false,
+      "id": "PTFxtXS47ZVRCdZIrEWvGw",
+      "alias": "golden-boy-pizza-san-francisco",
+      "name": "Golden Boy Pizza",
+      "url": "https://www.yelp.com/biz/golden-boy-pizza-san-francisco",
+      "rating": 4.3,
+      "review_count": 4885,
+      "price": "$",
+      "price_level": 1,
+      "categories": [
+        {
+          "title": "Pizza",
+          "alias": "pizza"
+        },
+        {
+          "title": "Italian",
+          "alias": "italian"
+        }
+      ],
+      "neighborhoods": [
+        "North Beach/Telegraph Hill"
+      ],
+      "address": "542 Green St",
+      "city": "San Francisco",
+      "phone": null,
+      "timezone": "America/Los_Angeles",
+      "opening_hours": [
+        {
+          "day": "Monday",
+          "open": "11:30",
+          "close": "21:30"
+        },
+        {
+          "day": "Tuesday",
+          "open": "11:30",
+          "close": "21:30"
+        },
+        {
+          "day": "Wednesday",
+          "open": "11:30",
+          "close": "21:30"
+        },
+        {
+          "day": "Thursday",
+          "open": "11:30",
+          "close": "21:30"
+        },
+        {
+          "day": "Friday",
+          "open": "11:30",
+          "close": "23:30"
+        },
+        {
+          "day": "Saturday",
+          "open": "11:30",
+          "close": "23:30"
+        },
+        {
+          "day": "Sunday",
+          "open": "11:30",
+          "close": "21:30"
+        }
+      ],
+      "snippet": "It's always poppin and super popular. Super simple but delicious pizza and a great deal.",
+      "snippet_type": "review",
+      "highlights": [],
+      "tags": [],
+      "photos": [
+        "https://s3-media0.fl.yelpcdn.com/bphoto/LzMZYAathPmoqKgXfx2iOg/ls.jpg"
+      ],
+      "alternate_names": [],
+      "is_service_area_business": false,
+      "is_yelp_guaranteed": false,
+      "has_verified_license": false
+    },
+    {
+      "position": 5,
+      "is_ad": false,
+      "id": "rq8j3j3yZCkySv7fFQfqRg",
+      "alias": "rose-pizzeria-san-francisco",
+      "name": "Rose Pizzeria",
+      "url": "https://www.yelp.com/biz/rose-pizzeria-san-francisco",
+      "rating": 3.9,
+      "review_count": 128,
+      "price": "$$",
+      "price_level": 2,
+      "categories": [
+        {
+          "title": "Pizza",
+          "alias": "pizza"
+        }
+      ],
+      "neighborhoods": [
+        "Inner Richmond"
+      ],
+      "address": "1 Clement St",
+      "city": "San Francisco",
+      "phone": null,
+      "timezone": "America/Los_Angeles",
+      "opening_hours": [
+        {
+          "day": "Monday",
+          "open": "11:30",
+          "close": "21:00"
+        },
+        {
+          "day": "Tuesday",
+          "open": "11:30",
+          "close": "21:00"
+        },
+        {
+          "day": "Wednesday",
+          "open": "11:30",
+          "close": "21:00"
+        },
+        {
+          "day": "Thursday",
+          "open": "11:30",
+          "close": "21:00"
+        },
+        {
+          "day": "Friday",
+          "open": "11:30",
+          "close": "21:00"
+        },
+        {
+          "day": "Saturday",
+          "open": "11:30",
+          "close": "21:00"
+        },
+        {
+          "day": "Sunday",
+          "open": "11:30",
+          "close": "21:00"
+        }
+      ],
+      "snippet": "This is a place worth returning to many times if you want a delicious pizza and salad.",
+      "snippet_type": "review",
+      "highlights": [],
+      "tags": [],
+      "photos": [
+        "https://s3-media0.fl.yelpcdn.com/bphoto/-7vNhhcePR5ixi3WHJSdhw/ls.jpg"
+      ],
+      "alternate_names": [],
+      "is_service_area_business": false,
+      "is_yelp_guaranteed": false,
+      "has_verified_license": false
+    },
+    {
+      "position": 6,
+      "is_ad": false,
+      "id": "75UY4SkdvuhJ-nZTKdVaMw",
+      "alias": "outta-sight-pizza-san-francisco",
+      "name": "Outta Sight Pizza",
+      "url": "https://www.yelp.com/biz/outta-sight-pizza-san-francisco",
+      "rating": 4.6,
+      "review_count": 511,
+      "price": "$",
+      "price_level": 1,
+      "categories": [
+        {
+          "title": "Pizza",
+          "alias": "pizza"
+        }
+      ],
+      "neighborhoods": [
+        "Civic Center"
+      ],
+      "address": "422 Larkin St",
+      "city": "San Francisco",
+      "phone": null,
+      "timezone": "America/Los_Angeles",
+      "opening_hours": [
+        {
+          "day": "Monday",
+          "open": "11:00",
+          "close": "21:00"
+        },
+        {
+          "day": "Tuesday",
+          "open": "11:00",
+          "close": "21:00"
+        },
+        {
+          "day": "Wednesday",
+          "open": "11:00",
+          "close": "21:00"
+        },
+        {
+          "day": "Thursday",
+          "open": "11:00",
+          "close": "21:00"
+        },
+        {
+          "day": "Friday",
+          "open": "11:00",
+          "close": "21:00"
+        },
+        {
+          "day": "Saturday",
+          "open": "11:00",
+          "close": "21:00"
+        },
+        {
+          "day": "Sunday",
+          "open": "11:00",
+          "close": "21:00"
+        }
+      ],
+      "snippet": "Lots of seating inside, super cool staff, and absolutely delicious pizza.",
+      "snippet_type": "review",
+      "highlights": [],
+      "tags": [],
+      "photos": [
+        "https://s3-media0.fl.yelpcdn.com/bphoto/TeU1odn80ePjzta_igJ6VQ/ls.jpg"
+      ],
+      "alternate_names": [],
+      "is_service_area_business": false,
+      "is_yelp_guaranteed": false,
+      "has_verified_license": false
+    },
+    {
+      "position": 7,
+      "is_ad": false,
+      "id": "sJtVBA96u_I8JICbpGZvYQ",
+      "alias": "hi-hat-san-francisco",
+      "name": "Hi Hat",
+      "url": "https://www.yelp.com/biz/hi-hat-san-francisco",
+      "rating": 4.5,
+      "review_count": 104,
+      "price": "$$",
+      "price_level": 2,
+      "categories": [
+        {
+          "title": "Beer Bar",
+          "alias": "beerbar"
+        },
+        {
+          "title": "Pizza",
+          "alias": "pizza"
+        },
+        {
+          "title": "Salad",
+          "alias": "salad"
+        }
+      ],
+      "neighborhoods": [
+        "Mission"
+      ],
+      "address": "1432 Valencia St",
+      "city": "San Francisco",
+      "phone": null,
+      "timezone": "America/Los_Angeles",
+      "opening_hours": [
+        {
+          "day": "Monday",
+          "open": "16:00",
+          "close": "22:00"
+        },
+        {
+          "day": "Tuesday",
+          "open": "19:30",
+          "close": "22:00"
+        },
+        {
+          "day": "Wednesday",
+          "open": "16:00",
+          "close": "22:00"
+        },
+        {
+          "day": "Thursday",
+          "open": "16:00",
+          "close": "22:00"
+        },
+        {
+          "day": "Friday",
+          "open": "16:00",
+          "close": "22:00"
+        },
+        {
+          "day": "Saturday",
+          "open": "15:00",
+          "close": "22:00"
+        },
+        {
+          "day": "Sunday",
+          "open": "15:00",
+          "close": "22:00"
+        }
+      ],
+      "snippet": "The chatter about Hi Hat is all true, delicious pizza with an amazing crust.",
+      "snippet_type": "review",
+      "highlights": [],
+      "tags": [],
+      "photos": [
+        "https://s3-media0.fl.yelpcdn.com/bphoto/GXbXaVR6rOAq90CTcETLqw/ls.jpg"
+      ],
+      "alternate_names": [],
+      "is_service_area_business": false,
+      "is_yelp_guaranteed": false,
+      "has_verified_license": false
+    },
+    {
+      "position": 8,
+      "is_ad": false,
+      "id": "xDwEMq8kgT0eQepn90Jkvg",
+      "alias": "arizmendi-bakery-san-francisco",
+      "name": "Arizmendi Bakery",
+      "url": "https://www.yelp.com/biz/arizmendi-bakery-san-francisco",
+      "rating": 4.5,
+      "review_count": 2435,
+      "price": "$",
+      "price_level": 1,
+      "categories": [
+        {
+          "title": "Bakeries",
+          "alias": null
+        },
+        {
+          "title": "Pizza",
+          "alias": "pizza"
+        }
+      ],
+      "neighborhoods": [
+        "Inner Sunset"
+      ],
+      "address": "1331 9th Ave",
+      "city": "San Francisco",
+      "phone": null,
+      "timezone": "America/Los_Angeles",
+      "opening_hours": [
+        {
+          "day": "Tuesday",
+          "open": "07:30",
+          "close": "18:00"
+        },
+        {
+          "day": "Wednesday",
+          "open": "07:30",
+          "close": "18:00"
+        },
+        {
+          "day": "Thursday",
+          "open": "07:30",
+          "close": "18:00"
+        },
+        {
+          "day": "Friday",
+          "open": "07:30",
+          "close": "18:00"
+        },
+        {
+          "day": "Saturday",
+          "open": "07:30",
+          "close": "18:00"
+        },
+        {
+          "day": "Sunday",
+          "open": "07:30",
+          "close": "18:00"
+        }
+      ],
+      "snippet": "Very delicious pizzas and breads. Staff was very accommodating. Would recommend!!!",
+      "snippet_type": "review",
+      "highlights": [],
+      "tags": [],
+      "photos": [
+        "https://s3-media0.fl.yelpcdn.com/bphoto/KWuT-JyKAOFl4E-ZVVMYnQ/ls.jpg"
+      ],
+      "alternate_names": [],
+      "is_service_area_business": false,
+      "is_yelp_guaranteed": false,
+      "has_verified_license": false
+    },
+    {
+      "position": 9,
+      "is_ad": false,
+      "id": "bX9oEDq6qvQuuf6sxbfwVw",
+      "alias": "pizzetta-napoletana-san-francisco",
+      "name": "Pizzetta Napoletana",
+      "url": "https://www.yelp.com/biz/pizzetta-napoletana-san-francisco",
+      "rating": 4.3,
+      "review_count": 338,
+      "price": "$$",
+      "price_level": 2,
+      "categories": [
+        {
+          "title": "Pizza",
+          "alias": "pizza"
+        }
+      ],
+      "neighborhoods": [
+        "Inner Sunset"
+      ],
+      "address": "775 Frederick St",
+      "city": "San Francisco",
+      "phone": null,
+      "timezone": "America/Los_Angeles",
+      "opening_hours": [
+        {
+          "day": "Monday",
+          "open": "12:00",
+          "close": "22:00"
+        },
+        {
+          "day": "Tuesday",
+          "open": "12:00",
+          "close": "22:00"
+        },
+        {
+          "day": "Wednesday",
+          "open": "12:00",
+          "close": "22:00"
+        },
+        {
+          "day": "Thursday",
+          "open": "12:00",
+          "close": "22:00"
+        },
+        {
+          "day": "Friday",
+          "open": "12:00",
+          "close": "22:00"
+        },
+        {
+          "day": "Saturday",
+          "open": "12:00",
+          "close": "22:00"
+        },
+        {
+          "day": "Sunday",
+          "open": "12:00",
+          "close": "22:00"
+        }
+      ],
+      "snippet": "Super friendly prompt service, amazing caesar salad, delicious pizza, cold glass of wine and an...",
+      "snippet_type": "review",
+      "highlights": [
+        "Locally owned & operated",
+        "Outdoor seating"
+      ],
+      "tags": [],
+      "photos": [
+        "https://s3-media0.fl.yelpcdn.com/bphoto/wCoiYXOMnuUI2LB1naoLWQ/ls.jpg"
+      ],
+      "alternate_names": [],
+      "is_service_area_business": false,
+      "is_yelp_guaranteed": false,
+      "has_verified_license": false
+    },
+    {
+      "position": 10,
+      "is_ad": false,
+      "id": "snTlXOecPHN_BN3Jkd6PZw",
+      "alias": "outta-sight-pizza-san-francisco-2",
+      "name": "Outta Sight Pizza",
+      "url": "https://www.yelp.com/biz/outta-sight-pizza-san-francisco-2",
+      "rating": 4.4,
+      "review_count": 243,
+      "price": "$",
+      "price_level": 1,
+      "categories": [
+        {
+          "title": "Pizza",
+          "alias": "pizza"
+        }
+      ],
+      "neighborhoods": [
+        "Financial District"
+      ],
+      "address": "643 Clay St",
+      "city": "San Francisco",
+      "phone": null,
+      "timezone": "America/Los_Angeles",
+      "opening_hours": [
+        {
+          "day": "Monday",
+          "open": "11:00",
+          "close": "20:00"
+        },
+        {
+          "day": "Tuesday",
+          "open": "11:00",
+          "close": "20:00"
+        },
+        {
+          "day": "Wednesday",
+          "open": "11:00",
+          "close": "20:00"
+        },
+        {
+          "day": "Thursday",
+          "open": "11:00",
+          "close": "20:00"
+        },
+        {
+          "day": "Friday",
+          "open": "11:00",
+          "close": "21:00"
+        },
+        {
+          "day": "Saturday",
+          "open": "11:00",
+          "close": "20:00"
+        },
+        {
+          "day": "Sunday",
+          "open": "11:00",
+          "close": "20:00"
+        }
+      ],
+      "snippet": "This is a great place with delicious pizza. It's a nice spot to drop by during a break and enjoy...",
+      "snippet_type": "review",
+      "highlights": [],
+      "tags": [],
+      "photos": [
+        "https://s3-media0.fl.yelpcdn.com/bphoto/onn2cei0qv5oJrpm7vsWVQ/ls.jpg"
+      ],
+      "alternate_names": [],
+      "is_service_area_business": false,
+      "is_yelp_guaranteed": false,
+      "has_verified_license": false
+    }
+  ],
+  "source_url": "https://www.yelp.com/search?find_desc=pizza&find_loc=San+Francisco%2C+CA",
+  "total_pages": 11,
+  "total_results": 240
+}
