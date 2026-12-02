@@ -81,177 +81,11 @@
       "is_yelp_guaranteed": false,
       "has_verified_license": false,
       "ad_placement": "vertical_0"
-    },
-    {
-      "position": 2,
-      "is_ad": true,
-      "id": "7RByla5B7JcUTqgMTRGVoA",
-      "alias": "hanabusa-cafe-chicago",
-      "name": "Hanabusa Cafe",
-      "url": "https://www.yelp.com/biz/hanabusa-cafe-chicago",
-      "rating": 3.9,
-      "review_count": 573,
-      "price": "$$",
-      "price_level": 2,
-      "categories": [
-        {
-          "title": "Pancakes",
-          "alias": "pancakes"
-        },
-        {
-          "title": "Cafes",
-          "alias": "cafes"
-        },
-        {
-          "title": "Japanese",
-          "alias": null
-        }
-      ],
-      "neighborhoods": [
-        "The Loop"
-      ],
-      "address": "29 E Madison St",
-      "city": "Chicago",
-      "phone": "(331) 273-3466",
-      "timezone": "America/Chicago",
-      "opening_hours": [
-        {
-          "day": "Monday",
-          "open": "09:00",
-          "close": "16:00"
-        },
-        {
-          "day": "Tuesday",
-          "open": "09:00",
-          "close": "16:00"
-        },
-        {
-          "day": "Wednesday",
-          "open": "09:00",
-          "close": "16:00"
-        },
-        {
-          "day": "Thursday",
-          "open": "09:00",
-          "close": "16:00"
-        },
-        {
-          "day": "Friday",
-          "open": "09:00",
-          "close": "16:00"
-        },
-        {
-          "day": "Saturday",
-          "open": "08:30",
-          "close": "16:00"
-        },
-        {
-          "day": "Sunday",
-          "open": "08:30",
-          "close": "16:00"
-        }
-      ],
-      "snippet": "Hanabusa Cafe from Toronto is now in Chicago. We are famous for our Japanese Soufflé pancake, and it is served with a variety of delicious sauces and…",
-      "snippet_type": "specialty",
-      "highlights": [],
-      "tags": [
-        "On their website: tea"
-      ],
-      "photos": [
-        "https://s3-media0.fl.yelpcdn.com/bphoto/BYOLKiAAEm1DScqFhwicSg/ls.jpg"
-      ],
-      "alternate_names": [],
-      "is_service_area_business": false,
-      "is_yelp_guaranteed": false,
-      "has_verified_license": false,
-      "ad_placement": "vertical_0"
-    },
-    {
-      "position": 3,
-      "is_ad": true,
-      "id": "lg4j69pybAAr8ULWh5Z03g",
-      "alias": "arwa-yemeni-coffee-chicago-2",
-      "name": "Arwa Yemeni Coffee",
-      "url": "https://www.yelp.com/biz/arwa-yemeni-coffee-chicago-2",
-      "rating": 4.4,
-      "review_count": 28,
-      "price": null,
-      "price_level": null,
-      "categories": [
-        {
-          "title": "Coffee & Tea",
-          "alias": "coffee"
-        },
-        {
-          "title": "Desserts",
-          "alias": "desserts"
-        }
-      ],
-      "neighborhoods": [
-        "Bucktown",
-        "Logan Square"
-      ],
-      "address": "1953 N Milwaukee Ave",
-      "city": "Chicago",
-      "phone": "(224) 300-0808",
-      "timezone": "America/Chicago",
-      "opening_hours": [
-        {
-          "day": "Monday",
-          "open": "07:00",
-          "close": "21:00"
-        },
-        {
-          "day": "Tuesday",
-          "open": "07:00",
-          "close": "21:00"
-        },
-        {
-          "day": "Wednesday",
-          "open": "07:00",
-          "close": "21:00"
-        },
-        {
-          "day": "Thursday",
-          "open": "07:00",
-          "close": "21:00"
-        },
-        {
-          "day": "Friday",
-          "open": "07:00",
-          "close": "23:00"
-        },
-        {
-          "day": "Saturday",
-          "open": "07:00",
-          "close": "23:00"
-        },
-        {
-          "day": "Sunday",
-          "open": "07:00",
-          "close": "20:00"
-        }
-      ],
-      "snippet": "Unique but still checks the every day box (for your morning coffee run, your remote work space) - feels like an easy routine vacation. Drinks are…",
-      "snippet_type": "review",
-      "highlights": [
-        "Locally owned & operated",
-        "Free WiFi"
-      ],
-      "tags": [],
-      "photos": [
-        "https://s3-media0.fl.yelpcdn.com/bphoto/2cQzv6cs5zSaTy4eFietig/ls.jpg"
-      ],
-      "alternate_names": [],
-      "is_service_area_business": false,
-      "is_yelp_guaranteed": false,
-      "has_verified_license": false,
-      "ad_placement": "vertical_0"
     }
   ],
   "did_you_mean": null,
-  "fetched_at": "2026-12-01T21:00:11Z",
-  "fetched_utc": 1796158811.174,
+  "fetched_at": "2026-12-02T00:11:42Z",
+  "fetched_utc": 1796170302.641,
   "filters": {
     "category": {
       "title": "Category",
@@ -846,10 +680,6 @@
       "url": "https://www.yelp.com/search?find_desc=Chitterlings&find_loc=Chicago%2C+IL"
     },
     {
-      "name": "Christmas Brunch",
-      "url": "https://www.yelp.com/search?find_desc=Christmas+Brunch&find_loc=Chicago%2C+IL"
-    },
-    {
       "name": "Christmas Dinner",
       "url": "https://www.yelp.com/search?find_desc=Christmas+Dinner&find_loc=Chicago%2C+IL"
     },
@@ -860,6 +690,10 @@
     {
       "name": "Coffee & Tea",
       "url": "https://www.yelp.com/search?find_desc=Coffee+%26+Tea&find_loc=Chicago%2C+IL"
+    },
+    {
+      "name": "Deviled Eggs",
+      "url": "https://www.yelp.com/search?find_desc=Deviled+Eggs&find_loc=Chicago%2C+IL"
     },
     {
       "name": "Dim Sum",
@@ -894,8 +728,8 @@
       "url": "https://www.yelp.com/search?find_desc=Hot+Pot&find_loc=Chicago%2C+IL"
     },
     {
-      "name": "Hotpot",
-      "url": "https://www.yelp.com/search?find_desc=Hotpot&find_loc=Chicago%2C+IL"
+      "name": "Hot Pot All You Can Eat",
+      "url": "https://www.yelp.com/search?find_desc=Hot+Pot+All+You+Can+Eat&find_loc=Chicago%2C+IL"
     },
     {
       "name": "Laptop Friendly Cafe",
@@ -904,6 +738,10 @@
     {
       "name": "Late Night Coffee Shops",
       "url": "https://www.yelp.com/search?find_desc=Late+Night+Coffee+Shops&find_loc=Chicago%2C+IL"
+    },
+    {
+      "name": "Meat Processing",
+      "url": "https://www.yelp.com/search?find_desc=Meat+Processing&find_loc=Chicago%2C+IL"
     },
     {
       "name": "Oatmeal",
@@ -926,16 +764,16 @@
       "url": "https://www.yelp.com/search?find_desc=Quiet+Place+to+Study&find_loc=Chicago%2C+IL"
     },
     {
-      "name": "Smoked Turkey",
-      "url": "https://www.yelp.com/search?find_desc=Smoked+Turkey&find_loc=Chicago%2C+IL"
-    },
-    {
       "name": "Study Cafe",
       "url": "https://www.yelp.com/search?find_desc=Study+Cafe&find_loc=Chicago%2C+IL"
     },
     {
       "name": "Study Spots",
       "url": "https://www.yelp.com/search?find_desc=Study+Spots&find_loc=Chicago%2C+IL"
+    },
+    {
+      "name": "Whats Open Right Now",
+      "url": "https://www.yelp.com/search?find_desc=Whats+Open+Right+Now&find_loc=Chicago%2C+IL"
     }
   ],
   "results": [
@@ -1023,78 +861,55 @@
     {
       "position": 2,
       "is_ad": false,
-      "id": "wj4KkXvKACFYNw7wKbdHWA",
-      "alias": "pedestrian-coffee-chicago",
-      "name": "Pedestrian Coffee",
-      "url": "https://www.yelp.com/biz/pedestrian-coffee-chicago",
-      "rating": 4.7,
-      "review_count": 100,
-      "price": "$$",
-      "price_level": 2,
+      "id": "ddPCEtOqyxPv_A9jOALleQ",
+      "alias": "kiubo-chicago",
+      "name": "Kiubo",
+      "url": "https://www.yelp.com/biz/kiubo-chicago",
+      "rating": 4.9,
+      "review_count": 7,
+      "price": null,
+      "price_level": null,
       "categories": [
         {
           "title": "Coffee & Tea",
           "alias": "coffee"
-        },
-        {
-          "title": "Coffee Roasteries",
-          "alias": "coffeeroasteries"
-        },
-        {
-          "title": "Bakeries",
-          "alias": "bakeries"
         }
       ],
       "neighborhoods": [
-        "Lakeview"
+        "Little Village"
       ],
-      "address": "939 W Belmont Ave",
+      "address": "2901 W Cermak Rd",
       "city": "Chicago",
       "phone": null,
       "timezone": "America/Chicago",
       "opening_hours": [
         {
           "day": "Monday",
-          "open": "07:00",
-          "close": "17:30"
-        },
-        {
-          "day": "Tuesday",
-          "open": "07:00",
-          "close": "17:30"
-        },
-        {
-          "day": "Wednesday",
-          "open": "07:00",
-          "close": "17:30"
-        },
-        {
-          "day": "Thursday",
-          "open": "07:00",
-          "close": "17:30"
+          "open": "08:00",
+          "close": "14:00"
         },
         {
           "day": "Friday",
-          "open": "07:00",
-          "close": "17:30"
+          "open": "08:00",
+          "close": "14:00"
         },
         {
           "day": "Saturday",
-          "open": "08:00",
-          "close": "17:30"
+          "open": "09:00",
+          "close": "15:00"
         },
         {
           "day": "Sunday",
-          "open": "08:00",
-          "close": "17:30"
+          "open": "09:00",
+          "close": "15:00"
         }
       ],
-      "snippet": "This is a great coffee shop with very kind baristas. There are several tables and study areas for...",
+      "snippet": "Great coffee and beautiful shop. Inspired concoctions that push the boundaries of coffee drinks.",
       "snippet_type": "review",
       "highlights": [],
       "tags": [],
       "photos": [
-        "https://s3-media0.fl.yelpcdn.com/bphoto/2_8VFUuTjrab1euv_4C6Dw/ls.jpg"
+        "https://s3-media0.fl.yelpcdn.com/bphoto/r5SUU3aqeSQKE7UtC0U7ug/ls.jpg"
       ],
       "alternate_names": [],
       "is_service_area_business": false,
@@ -1104,60 +919,72 @@
     {
       "position": 3,
       "is_ad": false,
-      "id": "7jGlW4CIWrK-b0obgvx_Rw",
-      "alias": "rare-tea-cellar-chicago-3",
-      "name": "Rare Tea Cellar",
-      "url": "https://www.yelp.com/biz/rare-tea-cellar-chicago-3",
-      "rating": 4.7,
-      "review_count": 6,
-      "price": "$$$",
-      "price_level": 3,
+      "id": "9LOWuhwOHw2BECECtOOatQ",
+      "alias": "friendly-coffee-lounge-berwyn-2",
+      "name": "Friendly Coffee Lounge",
+      "url": "https://www.yelp.com/biz/friendly-coffee-lounge-berwyn-2",
+      "rating": 4.8,
+      "review_count": 42,
+      "price": null,
+      "price_level": null,
       "categories": [
+        {
+          "title": "Music Venues",
+          "alias": null
+        },
         {
           "title": "Coffee & Tea",
           "alias": "coffee"
         }
       ],
-      "neighborhoods": [
-        "Lakeview"
-      ],
-      "address": "3701 N Ravenswood Ave",
-      "city": "Chicago",
+      "neighborhoods": [],
+      "address": "6731 W Roosevelt Rd",
+      "city": "Berwyn",
       "phone": null,
       "timezone": "America/Chicago",
       "opening_hours": [
         {
           "day": "Monday",
-          "open": "08:00",
-          "close": "16:00"
+          "open": "07:00",
+          "close": "21:00"
         },
         {
           "day": "Tuesday",
-          "open": "08:00",
-          "close": "16:00"
+          "open": "07:00",
+          "close": "22:00"
         },
         {
           "day": "Wednesday",
-          "open": "08:00",
-          "close": "16:00"
+          "open": "07:00",
+          "close": "00:00"
         },
         {
           "day": "Thursday",
-          "open": "08:00",
-          "close": "16:00"
+          "open": "07:00",
+          "close": "01:00"
         },
         {
           "day": "Friday",
+          "open": "07:00",
+          "close": "01:00"
+        },
+        {
+          "day": "Saturday",
           "open": "08:00",
-          "close": "16:00"
+          "close": "01:00"
+        },
+        {
+          "day": "Sunday",
+          "open": "08:00",
+          "close": "20:00"
         }
       ],
-      "snippet": "It's doesn't get any better than this. Their tea is amazing. I love complexly flavored teas, but they must not have any added artificial, or even…",
+      "snippet": "Friendly's Coffee Bar has great coffee, it's affordable, local, and they host great community...",
       "snippet_type": "review",
       "highlights": [],
       "tags": [],
       "photos": [
-        "https://s3-media0.fl.yelpcdn.com/bphoto/_409sM4-9EKDajbCM0lZVw/ls.jpg"
+        "https://s3-media0.fl.yelpcdn.com/bphoto/oyP0oxmqMGGZ35SmwIRVBQ/ls.jpg"
       ],
       "alternate_names": [],
       "is_service_area_business": false,
@@ -1166,6 +993,152 @@
     },
     {
       "position": 4,
+      "is_ad": false,
+      "id": "qYTLqAtRvJ-RczO40sAFvg",
+      "alias": "sip-of-hope-chicago-2",
+      "name": "Sip of Hope",
+      "url": "https://www.yelp.com/biz/sip-of-hope-chicago-2",
+      "rating": 4.7,
+      "review_count": 154,
+      "price": "$",
+      "price_level": 1,
+      "categories": [
+        {
+          "title": "Coffee & Tea",
+          "alias": "coffee"
+        }
+      ],
+      "neighborhoods": [
+        "Logan Square"
+      ],
+      "address": "3039 W Fullerton Ave",
+      "city": "Chicago",
+      "phone": null,
+      "timezone": "America/Chicago",
+      "opening_hours": [
+        {
+          "day": "Monday",
+          "open": "07:00",
+          "close": "13:00"
+        },
+        {
+          "day": "Tuesday",
+          "open": "07:00",
+          "close": "13:00"
+        },
+        {
+          "day": "Wednesday",
+          "open": "07:00",
+          "close": "13:00"
+        },
+        {
+          "day": "Thursday",
+          "open": "07:00",
+          "close": "13:00"
+        },
+        {
+          "day": "Friday",
+          "open": "07:00",
+          "close": "13:00"
+        },
+        {
+          "day": "Saturday",
+          "open": "07:00",
+          "close": "13:00"
+        },
+        {
+          "day": "Sunday",
+          "open": "07:00",
+          "close": "13:00"
+        }
+      ],
+      "snippet": "WOW! Great coffee for a great price supporting a great cause?? Count me in!!",
+      "snippet_type": "review",
+      "highlights": [],
+      "tags": [],
+      "photos": [
+        "https://s3-media0.fl.yelpcdn.com/bphoto/6MFYUcTsedPDFEOlanMgfA/ls.jpg"
+      ],
+      "alternate_names": [],
+      "is_service_area_business": false,
+      "is_yelp_guaranteed": false,
+      "has_verified_license": false
+    },
+    {
+      "position": 5,
+      "is_ad": false,
+      "id": "LFhCYsgTGGpDRJ2orRq3RQ",
+      "alias": "engine-coffee-chicago-2",
+      "name": "Engine Coffee",
+      "url": "https://www.yelp.com/biz/engine-coffee-chicago-2",
+      "rating": 4.7,
+      "review_count": 41,
+      "price": null,
+      "price_level": null,
+      "categories": [
+        {
+          "title": "Coffee & Tea",
+          "alias": "coffee"
+        }
+      ],
+      "neighborhoods": [
+        "West Town"
+      ],
+      "address": "1109 N Ashland Ave",
+      "city": "Chicago",
+      "phone": null,
+      "timezone": "America/Chicago",
+      "opening_hours": [
+        {
+          "day": "Monday",
+          "open": "07:00",
+          "close": "15:00"
+        },
+        {
+          "day": "Tuesday",
+          "open": "07:00",
+          "close": "15:00"
+        },
+        {
+          "day": "Wednesday",
+          "open": "07:00",
+          "close": "15:00"
+        },
+        {
+          "day": "Thursday",
+          "open": "07:00",
+          "close": "15:00"
+        },
+        {
+          "day": "Friday",
+          "open": "07:00",
+          "close": "15:00"
+        },
+        {
+          "day": "Saturday",
+          "open": "07:00",
+          "close": "15:00"
+        },
+        {
+          "day": "Sunday",
+          "open": "07:00",
+          "close": "15:00"
+        }
+      ],
+      "snippet": "Great coffee. I had an iced americano and it was rich and smooth. Great music... had fun listening...",
+      "snippet_type": "review",
+      "highlights": [],
+      "tags": [],
+      "photos": [
+        "https://s3-media0.fl.yelpcdn.com/bphoto/gHAmFSWhKq2Hi3bDq45KIg/ls.jpg"
+      ],
+      "alternate_names": [],
+      "is_service_area_business": false,
+      "is_yelp_guaranteed": false,
+      "has_verified_license": false
+    },
+    {
+      "position": 6,
       "is_ad": false,
       "id": "PqY5HTQxM33kjxRGru5V5g",
       "alias": "the-matcha-bar-kurimu-chicago",
@@ -1238,7 +1211,146 @@
       "has_verified_license": false
     },
     {
-      "position": 5,
+      "position": 7,
+      "is_ad": false,
+      "id": "7jGlW4CIWrK-b0obgvx_Rw",
+      "alias": "rare-tea-cellar-chicago-3",
+      "name": "Rare Tea Cellar",
+      "url": "https://www.yelp.com/biz/rare-tea-cellar-chicago-3",
+      "rating": 4.7,
+      "review_count": 6,
+      "price": "$$$",
+      "price_level": 3,
+      "categories": [
+        {
+          "title": "Coffee & Tea",
+          "alias": "coffee"
+        }
+      ],
+      "neighborhoods": [
+        "Lakeview"
+      ],
+      "address": "3701 N Ravenswood Ave",
+      "city": "Chicago",
+      "phone": null,
+      "timezone": "America/Chicago",
+      "opening_hours": [
+        {
+          "day": "Monday",
+          "open": "08:00",
+          "close": "16:00"
+        },
+        {
+          "day": "Tuesday",
+          "open": "08:00",
+          "close": "16:00"
+        },
+        {
+          "day": "Wednesday",
+          "open": "08:00",
+          "close": "16:00"
+        },
+        {
+          "day": "Thursday",
+          "open": "08:00",
+          "close": "16:00"
+        },
+        {
+          "day": "Friday",
+          "open": "08:00",
+          "close": "16:00"
+        }
+      ],
+      "snippet": "It's doesn't get any better than this. Their tea is amazing. I love complexly flavored teas, but they must not have any added artificial, or even…",
+      "snippet_type": "review",
+      "highlights": [],
+      "tags": [],
+      "photos": [
+        "https://s3-media0.fl.yelpcdn.com/bphoto/_409sM4-9EKDajbCM0lZVw/ls.jpg"
+      ],
+      "alternate_names": [],
+      "is_service_area_business": false,
+      "is_yelp_guaranteed": false,
+      "has_verified_license": false
+    },
+    {
+      "position": 8,
+      "is_ad": false,
+      "id": "HzFLDKOsvaZmfZ9UUqUGIg",
+      "alias": "prohibition-thc-cafe-chicago",
+      "name": "Prohibition THC Cafe",
+      "url": "https://www.yelp.com/biz/prohibition-thc-cafe-chicago",
+      "rating": 4.6,
+      "review_count": 18,
+      "price": null,
+      "price_level": null,
+      "categories": [
+        {
+          "title": "Coffee & Tea",
+          "alias": "coffee"
+        }
+      ],
+      "neighborhoods": [
+        "Near Southside"
+      ],
+      "address": "2113 S State St",
+      "city": "Chicago",
+      "phone": null,
+      "timezone": "America/Chicago",
+      "opening_hours": [
+        {
+          "day": "Monday",
+          "open": "10:00",
+          "close": "23:00"
+        },
+        {
+          "day": "Tuesday",
+          "open": "10:00",
+          "close": "23:00"
+        },
+        {
+          "day": "Wednesday",
+          "open": "10:00",
+          "close": "23:00"
+        },
+        {
+          "day": "Thursday",
+          "open": "10:00",
+          "close": "23:00"
+        },
+        {
+          "day": "Friday",
+          "open": "10:00",
+          "close": "01:00"
+        },
+        {
+          "day": "Saturday",
+          "open": "10:00",
+          "close": "01:00"
+        },
+        {
+          "day": "Sunday",
+          "open": "10:00",
+          "close": "23:00"
+        }
+      ],
+      "snippet": "Still, solid spot in the South Loop, great service, and a cool alternative to your usual...",
+      "snippet_type": "review",
+      "highlights": [
+        "Grab-and-go",
+        "Private events"
+      ],
+      "tags": [],
+      "photos": [
+        "https://s3-media0.fl.yelpcdn.com/bphoto/m7DG9Al_LUUiLUB-TABcqA/ls.jpg"
+      ],
+      "alternate_names": [],
+      "is_service_area_business": false,
+      "is_yelp_guaranteed": false,
+      "has_verified_license": false
+    },
+    {
+      "position": 9,
       "is_ad": false,
       "id": "4pL3Ix8PyEwvRGC3Q9zmWA",
       "alias": "the-coffee-and-tea-exchange-chicago-2",
@@ -1319,7 +1431,7 @@
       "has_verified_license": false
     },
     {
-      "position": 6,
+      "position": 10,
       "is_ad": false,
       "id": "YzW_qmZ5E4Zlp4LcAuwNtQ",
       "alias": "ritual-coffeehouse-chicago",
@@ -1386,321 +1498,6 @@
       "tags": [],
       "photos": [
         "https://s3-media0.fl.yelpcdn.com/bphoto/eu_GNmfGEbcIYp9T8uQjLg/ls.jpg"
-      ],
-      "alternate_names": [],
-      "is_service_area_business": false,
-      "is_yelp_guaranteed": false,
-      "has_verified_license": false
-    },
-    {
-      "position": 7,
-      "is_ad": false,
-      "id": "sUWKv886Sv24sc8IZugUkQ",
-      "alias": "elevate-coffee-boystown-chicago-2",
-      "name": "Elevate Coffee - Boystown",
-      "url": "https://www.yelp.com/biz/elevate-coffee-boystown-chicago-2",
-      "rating": 4.5,
-      "review_count": 136,
-      "price": "$$",
-      "price_level": 2,
-      "categories": [
-        {
-          "title": "Coffee & Tea",
-          "alias": "coffee"
-        },
-        {
-          "title": "Sandwiches",
-          "alias": "sandwiches"
-        },
-        {
-          "title": "Donuts",
-          "alias": "donuts"
-        }
-      ],
-      "neighborhoods": [
-        "Lakeview"
-      ],
-      "address": "3344 N Halsted St",
-      "city": "Chicago",
-      "phone": null,
-      "timezone": "America/Chicago",
-      "opening_hours": [
-        {
-          "day": "Monday",
-          "open": "07:30",
-          "close": "18:00"
-        },
-        {
-          "day": "Tuesday",
-          "open": "07:30",
-          "close": "18:00"
-        },
-        {
-          "day": "Wednesday",
-          "open": "07:30",
-          "close": "18:00"
-        },
-        {
-          "day": "Thursday",
-          "open": "07:30",
-          "close": "18:00"
-        },
-        {
-          "day": "Friday",
-          "open": "07:30",
-          "close": "18:00"
-        },
-        {
-          "day": "Saturday",
-          "open": "07:30",
-          "close": "18:00"
-        },
-        {
-          "day": "Sunday",
-          "open": "07:30",
-          "close": "18:00"
-        }
-      ],
-      "snippet": "They offer really great coffee and espresso drinks. The scones were delicious and we're eager to try...",
-      "snippet_type": "review",
-      "highlights": [],
-      "tags": [],
-      "photos": [
-        "https://s3-media0.fl.yelpcdn.com/bphoto/x8aIu2Z5Qyuqg7jCkw2GKQ/ls.jpg"
-      ],
-      "alternate_names": [],
-      "is_service_area_business": false,
-      "is_yelp_guaranteed": false,
-      "has_verified_license": false
-    },
-    {
-      "position": 8,
-      "is_ad": false,
-      "id": "RJ15GOIUTEAfmmZufGGscw",
-      "alias": "standing-passengers-chicago",
-      "name": "Standing Passengers",
-      "url": "https://www.yelp.com/biz/standing-passengers-chicago",
-      "rating": 4.5,
-      "review_count": 165,
-      "price": "$$",
-      "price_level": 2,
-      "categories": [
-        {
-          "title": "Coffee & Tea",
-          "alias": "coffee"
-        },
-        {
-          "title": "Art Galleries",
-          "alias": null
-        }
-      ],
-      "neighborhoods": [
-        "Noble Square",
-        "West Town"
-      ],
-      "address": "1458 W Chicago Ave",
-      "city": "Chicago",
-      "phone": null,
-      "timezone": "America/Chicago",
-      "opening_hours": [
-        {
-          "day": "Monday",
-          "open": "07:00",
-          "close": "19:00"
-        },
-        {
-          "day": "Tuesday",
-          "open": "07:00",
-          "close": "19:00"
-        },
-        {
-          "day": "Wednesday",
-          "open": "07:00",
-          "close": "19:00"
-        },
-        {
-          "day": "Thursday",
-          "open": "07:00",
-          "close": "19:00"
-        },
-        {
-          "day": "Friday",
-          "open": "07:00",
-          "close": "19:00"
-        },
-        {
-          "day": "Saturday",
-          "open": "07:00",
-          "close": "19:00"
-        },
-        {
-          "day": "Sunday",
-          "open": "08:00",
-          "close": "19:00"
-        }
-      ],
-      "snippet": "Very friendly workers, great coffee by dark matter and awesome donuts by Do-Rite!",
-      "snippet_type": "review",
-      "highlights": [],
-      "tags": [],
-      "photos": [
-        "https://s3-media0.fl.yelpcdn.com/bphoto/t7KA8YasQj9orsHsvbPeVQ/ls.jpg"
-      ],
-      "alternate_names": [],
-      "is_service_area_business": false,
-      "is_yelp_guaranteed": false,
-      "has_verified_license": false
-    },
-    {
-      "position": 9,
-      "is_ad": false,
-      "id": "5Etkkvg50h2U2Kn5DG7xAg",
-      "alias": "altar-home-chicago",
-      "name": "Altar Home",
-      "url": "https://www.yelp.com/biz/altar-home-chicago",
-      "rating": 4.5,
-      "review_count": 23,
-      "price": null,
-      "price_level": null,
-      "categories": [
-        {
-          "title": "Home Decor",
-          "alias": null
-        },
-        {
-          "title": "Coffee & Tea",
-          "alias": "coffee"
-        }
-      ],
-      "neighborhoods": [
-        "Ukrainian Village",
-        "West Town"
-      ],
-      "address": "1858 W Chicago Ave",
-      "city": "Chicago",
-      "phone": null,
-      "timezone": "America/Chicago",
-      "opening_hours": [
-        {
-          "day": "Monday",
-          "open": "07:00",
-          "close": "16:00"
-        },
-        {
-          "day": "Tuesday",
-          "open": "07:00",
-          "close": "19:00"
-        },
-        {
-          "day": "Wednesday",
-          "open": "07:00",
-          "close": "19:00"
-        },
-        {
-          "day": "Thursday",
-          "open": "07:00",
-          "close": "19:00"
-        },
-        {
-          "day": "Friday",
-          "open": "07:00",
-          "close": "19:00"
-        },
-        {
-          "day": "Saturday",
-          "open": "08:00",
-          "close": "18:00"
-        },
-        {
-          "day": "Sunday",
-          "open": "08:00",
-          "close": "17:00"
-        }
-      ],
-      "snippet": "and unique concept to have such a breathtakingly beautiful space, coupled with a great coffee shop.",
-      "snippet_type": "review",
-      "highlights": [],
-      "tags": [],
-      "photos": [
-        "https://s3-media0.fl.yelpcdn.com/bphoto/w3G3rhFicwCSlirpR0J2rA/ls.jpg"
-      ],
-      "alternate_names": [],
-      "is_service_area_business": false,
-      "is_yelp_guaranteed": false,
-      "has_verified_license": false
-    },
-    {
-      "position": 10,
-      "is_ad": false,
-      "id": "w0dLQmd9IYDTdAz6FK2Szg",
-      "alias": "ground-up-chicago",
-      "name": "Ground Up",
-      "url": "https://www.yelp.com/biz/ground-up-chicago",
-      "rating": 4.5,
-      "review_count": 178,
-      "price": "$$",
-      "price_level": 2,
-      "categories": [
-        {
-          "title": "Coffee & Tea",
-          "alias": "coffee"
-        },
-        {
-          "title": "Bakeries",
-          "alias": "bakeries"
-        }
-      ],
-      "neighborhoods": [
-        "West Loop",
-        "Near West Side"
-      ],
-      "address": "900 W Van Buren St",
-      "city": "Chicago",
-      "phone": null,
-      "timezone": "America/Chicago",
-      "opening_hours": [
-        {
-          "day": "Monday",
-          "open": "06:00",
-          "close": "18:00"
-        },
-        {
-          "day": "Tuesday",
-          "open": "06:00",
-          "close": "18:00"
-        },
-        {
-          "day": "Wednesday",
-          "open": "06:00",
-          "close": "18:00"
-        },
-        {
-          "day": "Thursday",
-          "open": "06:00",
-          "close": "18:00"
-        },
-        {
-          "day": "Friday",
-          "open": "06:00",
-          "close": "18:00"
-        },
-        {
-          "day": "Saturday",
-          "open": "07:30",
-          "close": "17:00"
-        },
-        {
-          "day": "Sunday",
-          "open": "07:30",
-          "close": "17:00"
-        }
-      ],
-      "snippet": "So awesome to have a great coffee shop in the West Loop! The pastries and coffee are great and...",
-      "snippet_type": "review",
-      "highlights": [],
-      "tags": [],
-      "photos": [
-        "https://s3-media0.fl.yelpcdn.com/bphoto/NhERKmxJmG4c8qO1uQ5lgg/ls.jpg"
       ],
       "alternate_names": [],
       "is_service_area_business": false,

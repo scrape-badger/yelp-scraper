@@ -201,7 +201,7 @@ response.raise_for_status()
 print(json.dumps(response.json(), indent=2, ensure_ascii=False))
 ```
 
-[Node.js](examples/nodejs/search-filtered.mjs) · [cURL](examples/curl/search-filtered.sh) · [Output sample](output-samples/search-filtered.json) (42 KB)
+[Node.js](examples/nodejs/search-filtered.mjs) · [cURL](examples/curl/search-filtered.sh) · [Output sample](output-samples/search-filtered.json) (37 KB)
 
 ### Search Yelp Canada
 

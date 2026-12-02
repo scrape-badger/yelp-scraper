@@ -3,86 +3,6 @@
     {
       "position": 1,
       "is_ad": true,
-      "id": "yPxYIAJXOJJtpD1YT5fSIA",
-      "alias": "north-beach-pizza-san-francisco-4",
-      "name": "North Beach Pizza",
-      "url": "https://www.yelp.com/biz/north-beach-pizza-san-francisco-4",
-      "rating": 3,
-      "review_count": 339,
-      "price": "$",
-      "price_level": 1,
-      "categories": [
-        {
-          "title": "Pizza",
-          "alias": "pizza"
-        },
-        {
-          "title": "Italian",
-          "alias": "italian"
-        },
-        {
-          "title": "Sandwiches",
-          "alias": "sandwiches"
-        }
-      ],
-      "neighborhoods": [
-        "Cole Valley"
-      ],
-      "address": "800 Stanyan St",
-      "city": "San Francisco",
-      "phone": "(415) 751-2300",
-      "timezone": "America/Los_Angeles",
-      "opening_hours": [
-        {
-          "day": "Monday",
-          "open": "10:00",
-          "close": "22:00"
-        },
-        {
-          "day": "Tuesday",
-          "open": "10:00",
-          "close": "22:00"
-        },
-        {
-          "day": "Wednesday",
-          "open": "10:00",
-          "close": "22:00"
-        },
-        {
-          "day": "Friday",
-          "open": "12:00",
-          "close": "23:00"
-        },
-        {
-          "day": "Saturday",
-          "open": "10:00",
-          "close": "23:00"
-        },
-        {
-          "day": "Sunday",
-          "open": "10:00",
-          "close": "22:00"
-        }
-      ],
-      "snippet": "This is my favorite palace to get food for lunch. I always ordered the pepperoni pizza. Amazing pizza with delicious cheese and yummy. Great crust.…",
-      "snippet_type": "review",
-      "highlights": [
-        "Locally owned & operated",
-        "43 years in business"
-      ],
-      "tags": [],
-      "photos": [
-        "https://s3-media0.fl.yelpcdn.com/bphoto/avN1Mu66_b4kqV-hr-lUow/ls.jpg"
-      ],
-      "alternate_names": [],
-      "is_service_area_business": false,
-      "is_yelp_guaranteed": false,
-      "has_verified_license": false,
-      "ad_placement": "vertical_0"
-    },
-    {
-      "position": 2,
-      "is_ad": true,
       "id": "fES8K9oZuw2o_eBLYQb2PA",
       "alias": "curry-pizza-house-san-francisco-san-francisco-2",
       "name": "Curry Pizza House San Francisco",
@@ -157,7 +77,92 @@
       ],
       "tags": [],
       "photos": [
-        "https://s3-media0.fl.yelpcdn.com/bphoto/jxk4buLooZhvpW134y9mUw/ls.jpg"
+        "https://s3-media0.fl.yelpcdn.com/bphoto/XwRjDWJCIEG3bZ4KyGBnbA/ls.jpg"
+      ],
+      "alternate_names": [],
+      "is_service_area_business": false,
+      "is_yelp_guaranteed": false,
+      "has_verified_license": false,
+      "ad_placement": "vertical_0"
+    },
+    {
+      "position": 2,
+      "is_ad": true,
+      "id": "tCD2Yxgto1krH9_Zrfu3MA",
+      "alias": "sf-hole-in-the-wall-pizza-san-francisco-3",
+      "name": "SF Hole in the Wall Pizza",
+      "url": "https://www.yelp.com/biz/sf-hole-in-the-wall-pizza-san-francisco-3",
+      "rating": 3.7,
+      "review_count": 430,
+      "price": null,
+      "price_level": null,
+      "categories": [
+        {
+          "title": "Pizza",
+          "alias": "pizza"
+        },
+        {
+          "title": "Italian",
+          "alias": "italian"
+        },
+        {
+          "title": "Burgers",
+          "alias": "burgers"
+        }
+      ],
+      "neighborhoods": [
+        "Outer Sunset"
+      ],
+      "address": "1825 Irving St",
+      "city": "San Francisco",
+      "phone": "(628) 466-0369",
+      "timezone": "America/Los_Angeles",
+      "opening_hours": [
+        {
+          "day": "Monday",
+          "open": "11:00",
+          "close": "23:00"
+        },
+        {
+          "day": "Tuesday",
+          "open": "11:00",
+          "close": "23:00"
+        },
+        {
+          "day": "Wednesday",
+          "open": "11:00",
+          "close": "00:00"
+        },
+        {
+          "day": "Thursday",
+          "open": "11:00",
+          "close": "00:00"
+        },
+        {
+          "day": "Friday",
+          "open": "11:00",
+          "close": "01:00"
+        },
+        {
+          "day": "Saturday",
+          "open": "11:00",
+          "close": "01:00"
+        },
+        {
+          "day": "Sunday",
+          "open": "11:00",
+          "close": "00:00"
+        }
+      ],
+      "snippet": "I love pizza and this place have great pizza choices food is delicious and the service is amazing unique ambience those that you know you will find…",
+      "snippet_type": "review",
+      "highlights": [
+        "Locally owned & operated",
+        "Established in 1997"
+      ],
+      "tags": [],
+      "photos": [
+        "https://s3-media0.fl.yelpcdn.com/bphoto/amgMYp6jvF4m2WUIPxPlBA/ls.jpg"
       ],
       "alternate_names": [],
       "is_service_area_business": false,
@@ -250,8 +255,8 @@
     }
   ],
   "did_you_mean": null,
-  "fetched_at": "2026-12-01T20:59:48Z",
-  "fetched_utc": 1796158788.14,
+  "fetched_at": "2026-12-02T00:11:19Z",
+  "fetched_utc": 1796170279.698,
   "filters": {
     "category": {
       "title": "Category",
@@ -1584,6 +1589,90 @@
     {
       "position": 8,
       "is_ad": false,
+      "id": "IxDRIBkKtP-f24sr5zHAhQ",
+      "alias": "pink-onion-san-francisco",
+      "name": "Pink Onion",
+      "url": "https://www.yelp.com/biz/pink-onion-san-francisco",
+      "rating": 4.5,
+      "review_count": 1465,
+      "price": "$$",
+      "price_level": 2,
+      "categories": [
+        {
+          "title": "Pizza",
+          "alias": "pizza"
+        },
+        {
+          "title": "Italian",
+          "alias": "italian"
+        },
+        {
+          "title": "Gastropubs",
+          "alias": "gastropubs"
+        }
+      ],
+      "neighborhoods": [
+        "Mission"
+      ],
+      "address": "64 14th St",
+      "city": "San Francisco",
+      "phone": null,
+      "timezone": "America/Los_Angeles",
+      "opening_hours": [
+        {
+          "day": "Monday",
+          "open": "16:00",
+          "close": "22:00"
+        },
+        {
+          "day": "Tuesday",
+          "open": "16:00",
+          "close": "22:00"
+        },
+        {
+          "day": "Wednesday",
+          "open": "16:00",
+          "close": "22:00"
+        },
+        {
+          "day": "Thursday",
+          "open": "16:00",
+          "close": "22:00"
+        },
+        {
+          "day": "Friday",
+          "open": "16:00",
+          "close": "22:00"
+        },
+        {
+          "day": "Saturday",
+          "open": "16:00",
+          "close": "22:00"
+        },
+        {
+          "day": "Sunday",
+          "open": "16:00",
+          "close": "22:00"
+        }
+      ],
+      "snippet": "I mean, how can you go wrong with super creamy pasta and delicious pizza along with the best...",
+      "snippet_type": "review",
+      "highlights": [
+        "Hipster vibe",
+        "Family-owned & operated"
+      ],
+      "tags": [],
+      "photos": [
+        "https://s3-media0.fl.yelpcdn.com/bphoto/8GtQUJi_GHlrng88Mv9TOQ/ls.jpg"
+      ],
+      "alternate_names": [],
+      "is_service_area_business": false,
+      "is_yelp_guaranteed": false,
+      "has_verified_license": false
+    },
+    {
+      "position": 9,
+      "is_ad": false,
       "id": "xDwEMq8kgT0eQepn90Jkvg",
       "alias": "arizmendi-bakery-san-francisco",
       "name": "Arizmendi Bakery",
@@ -1654,7 +1743,7 @@
       "has_verified_license": false
     },
     {
-      "position": 9,
+      "position": 10,
       "is_ad": false,
       "id": "bX9oEDq6qvQuuf6sxbfwVw",
       "alias": "pizzetta-napoletana-san-francisco",
@@ -1723,79 +1812,6 @@
       "tags": [],
       "photos": [
         "https://s3-media0.fl.yelpcdn.com/bphoto/wCoiYXOMnuUI2LB1naoLWQ/ls.jpg"
-      ],
-      "alternate_names": [],
-      "is_service_area_business": false,
-      "is_yelp_guaranteed": false,
-      "has_verified_license": false
-    },
-    {
-      "position": 10,
-      "is_ad": false,
-      "id": "snTlXOecPHN_BN3Jkd6PZw",
-      "alias": "outta-sight-pizza-san-francisco-2",
-      "name": "Outta Sight Pizza",
-      "url": "https://www.yelp.com/biz/outta-sight-pizza-san-francisco-2",
-      "rating": 4.4,
-      "review_count": 243,
-      "price": "$",
-      "price_level": 1,
-      "categories": [
-        {
-          "title": "Pizza",
-          "alias": "pizza"
-        }
-      ],
-      "neighborhoods": [
-        "Financial District"
-      ],
-      "address": "643 Clay St",
-      "city": "San Francisco",
-      "phone": null,
-      "timezone": "America/Los_Angeles",
-      "opening_hours": [
-        {
-          "day": "Monday",
-          "open": "11:00",
-          "close": "20:00"
-        },
-        {
-          "day": "Tuesday",
-          "open": "11:00",
-          "close": "20:00"
-        },
-        {
-          "day": "Wednesday",
-          "open": "11:00",
-          "close": "20:00"
-        },
-        {
-          "day": "Thursday",
-          "open": "11:00",
-          "close": "20:00"
-        },
-        {
-          "day": "Friday",
-          "open": "11:00",
-          "close": "21:00"
-        },
-        {
-          "day": "Saturday",
-          "open": "11:00",
-          "close": "20:00"
-        },
-        {
-          "day": "Sunday",
-          "open": "11:00",
-          "close": "20:00"
-        }
-      ],
-      "snippet": "This is a great place with delicious pizza. It's a nice spot to drop by during a break and enjoy...",
-      "snippet_type": "review",
-      "highlights": [],
-      "tags": [],
-      "photos": [
-        "https://s3-media0.fl.yelpcdn.com/bphoto/onn2cei0qv5oJrpm7vsWVQ/ls.jpg"
       ],
       "alternate_names": [],
       "is_service_area_business": false,
